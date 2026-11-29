@@ -1680,6 +1680,19 @@
     }
   ],
   "Stångtjärnsstugan": [],
+  "Sundbybergs konstsnöspår": [],
+  "Sundbybergs": [
+    {
+      "lat": 59.36288,
+      "lon": 17.96814,
+      "namn": "Sundbybergs kommun, Stockholms län, Sverige"
+    },
+    {
+      "lat": 59.36667,
+      "lon": 17.95,
+      "namn": "Sundbybergs kommun, Stockholms län, 168 71, Sverige"
+    }
+  ],
   "Sundsvall Hulistugan": [
     {
       "lat": 62.41943,
@@ -2137,6 +2150,7 @@
   ],
   "Vårby skidstadion, Domsjö Örnsköldsvik": [],
   "bestämt": [],
+  "konstsnöspår": [],
   "Älvdalens skidstadion": [
     {
       "lat": 61.22886,
