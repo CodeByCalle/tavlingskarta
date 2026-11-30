@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-11-29T11:10:12.847Z",
+ "hamtad": "2026-11-30T12:32:17.380Z",
  "tavlingar": [
   {
    "id": 48150,
@@ -11,7 +11,7 @@
    "arrangor": "IK Stern",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Anmälan stängd",
+   "status": "Genomfört",
    "lat": 57.70723,
    "lon": 11.96702,
    "ungefarlig": false
@@ -26,7 +26,7 @@
    "arrangor": "Lycksele IF",
    "niva": "Nordisk",
    "typ": "Nordisk tävling",
-   "status": "Anmälan stängd",
+   "status": "Genomfört",
    "lat": 64.5973,
    "lon": 18.6607,
    "ungefarlig": false
@@ -191,7 +191,7 @@
    "arrangor": "Skellefteå SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 64.75202,
    "lon": 20.95934,
    "ungefarlig": false
@@ -783,7 +783,7 @@
   },
   {
    "id": 47972,
-   "namn": "Prel AlnöRacet",
+   "namn": "Eurocon Sitebase- racet",
    "start": "2027-01-15",
    "slut": "2027-01-15",
    "plats": "Alnö Skidstadion",
@@ -846,7 +846,7 @@
    "namn": "SkiGo Crossen",
    "start": "2027-01-16",
    "slut": "2027-01-16",
-   "plats": null,
+   "plats": "Alnö Skidstadion",
    "distrikt": "Medelpad",
    "arrangor": "Alnö SK",
    "niva": "Nationell",
@@ -936,7 +936,7 @@
    "namn": "Alnörännet",
    "start": "2027-01-17",
    "slut": "2027-01-17",
-   "plats": null,
+   "plats": "Alnö Skidstadion",
    "distrikt": "Medelpad",
    "arrangor": "Alnö SK",
    "niva": "Nationell",
@@ -1406,7 +1406,7 @@
    "arrangor": "Häggenås SK",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 63.39078,
    "lon": 14.89369,
    "ungefarlig": false
