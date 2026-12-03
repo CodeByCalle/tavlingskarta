@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-01T20:03:28.009Z",
+ "hamtad": "2026-12-03T01:12:56.648Z",
  "tavlingar": [
   {
    "id": 48150,
@@ -56,7 +56,7 @@
    "arrangor": "Särna SK",
    "niva": "FIS",
    "typ": "FIS Junior/Senior Cup",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 61.88961,
    "lon": 12.83307,
    "ungefarlig": false
@@ -101,7 +101,7 @@
    "arrangor": "Matfors SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 62.34677,
    "lon": 17.01998,
    "ungefarlig": false
@@ -731,7 +731,7 @@
    "arrangor": "IFK Hedemora SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 60.26315,
    "lon": 15.93737,
    "ungefarlig": false
@@ -944,6 +944,21 @@
    "status": "Anmälan öppen",
    "lat": 59.71355,
    "lon": 14.16803,
+   "ungefarlig": false
+  },
+  {
+   "id": 48273,
+   "namn": "DM Teamsprint",
+   "start": "2027-01-17",
+   "slut": "2027-01-17",
+   "plats": "Tallbacken",
+   "distrikt": "Småland",
+   "arrangor": "SOK Aneby",
+   "niva": "Distrikt",
+   "typ": "Distriktsmästerskap",
+   "status": "Godkänt",
+   "lat": 56.89348,
+   "lon": 13.77849,
    "ungefarlig": false
   },
   {
@@ -1271,7 +1286,7 @@
    "arrangor": "IFK Hedemora SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 60.26315,
    "lon": 15.93737,
    "ungefarlig": false
@@ -1484,21 +1499,6 @@
    "status": "Godkänt",
    "lat": 65.22295,
    "lon": 21.28234,
-   "ungefarlig": false
-  },
-  {
-   "id": 47773,
-   "namn": "Umeloppet 2027",
-   "start": "2027-01-31",
-   "slut": "2027-01-31",
-   "plats": "Forslunda Gymnasiet, Umeå",
-   "distrikt": "Västerbotten",
-   "arrangor": "Västerbottens Skidveteraner",
-   "niva": "Nordisk",
-   "typ": "Nordisk tävling",
-   "status": "Godkänt",
-   "lat": 63.82566,
-   "lon": 20.26307,
    "ungefarlig": false
   },
   {
@@ -2267,6 +2267,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48258,
+   "namn": "Svartbäcksmålaloppet",
+   "start": "2027-02-20",
+   "slut": "2027-02-20",
+   "plats": "Svartbäcksmåla",
+   "distrikt": "Småland",
+   "arrangor": "Nybro Skidklubb",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 56.72188,
+   "lon": 15.93733,
+   "ungefarlig": false
+  },
+  {
    "id": 48149,
    "namn": "Täbycrossen",
    "start": "2027-02-21",
@@ -2582,6 +2597,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48325,
+   "namn": "Anmälan riksfinal Folksam cup",
+   "start": "2027-03-05",
+   "slut": "2027-03-07",
+   "plats": "Boden",
+   "distrikt": null,
+   "arrangor": "Smålands Skidförbund",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 65.84026,
+   "lon": 21.63461,
+   "ungefarlig": false
+  },
+  {
    "id": 47746,
    "namn": "LillaVM/Malmbergsspelen",
    "start": "2027-03-06",
@@ -2637,6 +2667,21 @@
    "niva": "Nationell",
    "typ": "Tävling",
    "status": "Godkänt",
+   "lat": 63.34241,
+   "lon": 13.47202,
+   "ungefarlig": false
+  },
+  {
+   "id": 48324,
+   "namn": "Anmälan Ski Team riksfinal",
+   "start": "2027-03-12",
+   "slut": "2027-03-14",
+   "plats": "Järpen",
+   "distrikt": null,
+   "arrangor": "Smålands Skidförbund",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
    "lat": 63.34241,
    "lon": 13.47202,
    "ungefarlig": false
@@ -2927,21 +2972,6 @@
    "ungefarlig": false
   },
   {
-   "id": 48010,
-   "namn": "Stenhammarsloppet",
-   "start": "2027-03-21",
-   "slut": "2027-03-21",
-   "plats": "Skidstadion, Backe",
-   "distrikt": "Jämtland-Härjedalen",
-   "arrangor": "Backe IF",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 63.81064,
-   "lon": 16.40579,
-   "ungefarlig": false
-  },
-  {
    "id": 47725,
    "namn": "Kopparrajden",
    "start": "2027-03-21",
@@ -2954,6 +2984,21 @@
    "status": "Godkänt",
    "lat": 67.64689,
    "lon": 21.09349,
+   "ungefarlig": false
+  },
+  {
+   "id": 48010,
+   "namn": "Stenhammarsloppet",
+   "start": "2027-03-21",
+   "slut": "2027-03-21",
+   "plats": "Skidstadion, Backe",
+   "distrikt": "Jämtland-Härjedalen",
+   "arrangor": "Backe IF",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 63.81064,
+   "lon": 16.40579,
    "ungefarlig": false
   },
   {
