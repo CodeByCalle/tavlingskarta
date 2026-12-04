@@ -1,21 +1,6 @@
 {
- "hamtad": "2026-12-03T01:12:56.648Z",
+ "hamtad": "2026-12-04T03:40:45.149Z",
  "tavlingar": [
-  {
-   "id": 48150,
-   "namn": "Göteborgspremiären - kvällscup #1",
-   "start": "2026-11-27",
-   "slut": "2026-11-27",
-   "plats": "Skidome Serneke Arena - Göteborg",
-   "distrikt": "Göteborg",
-   "arrangor": "IK Stern",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Genomfört",
-   "lat": 57.70723,
-   "lon": 11.96702,
-   "ungefarlig": false
-  },
   {
    "id": 47783,
    "namn": "Tannbergshelgen",
@@ -56,7 +41,7 @@
    "arrangor": "Särna SK",
    "niva": "FIS",
    "typ": "FIS Junior/Senior Cup",
-   "status": "Anmälan stängd",
+   "status": "Godkänt",
    "lat": 61.88961,
    "lon": 12.83307,
    "ungefarlig": false
@@ -71,7 +56,7 @@
    "arrangor": "Gällivare SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 67.10717,
    "lon": 20.6456,
    "ungefarlig": false
@@ -86,7 +71,7 @@
    "arrangor": "IFK Umeå",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 63.82773,
    "lon": 20.34793,
    "ungefarlig": false
@@ -1436,7 +1421,7 @@
    "arrangor": "OK Renen",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 65.73179,
    "lon": 23.72489,
    "ungefarlig": false
@@ -1499,6 +1484,21 @@
    "status": "Godkänt",
    "lat": 65.22295,
    "lon": 21.28234,
+   "ungefarlig": false
+  },
+  {
+   "id": 47773,
+   "namn": "Umeloppet 2027",
+   "start": "2027-01-31",
+   "slut": "2027-01-31",
+   "plats": "Forslunda Gymnasiet, Umeå",
+   "distrikt": "Västerbotten",
+   "arrangor": "Västerbottens Skidveteraner",
+   "niva": "Nordisk",
+   "typ": "Nordisk tävling",
+   "status": "Godkänt",
+   "lat": 63.82566,
+   "lon": 20.26307,
    "ungefarlig": false
   },
   {
