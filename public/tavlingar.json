@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-04T03:40:45.149Z",
+ "hamtad": "2026-12-05T11:17:14.302Z",
  "tavlingar": [
   {
    "id": 47783,
@@ -17,21 +17,6 @@
    "ungefarlig": false
   },
   {
-   "id": 48086,
-   "namn": "Premiärsprinten Västerås",
-   "start": "2026-11-28",
-   "slut": "2026-11-28",
-   "plats": "Vedbobacken Västerås",
-   "distrikt": "Västmanland",
-   "arrangor": "Västerås Skidklubb",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Genomfört",
-   "lat": 59.6244,
-   "lon": 16.48491,
-   "ungefarlig": false
-  },
-  {
    "id": 47897,
    "namn": "Smart Energy Cup och FIS junior",
    "start": "2026-12-04",
@@ -41,7 +26,7 @@
    "arrangor": "Särna SK",
    "niva": "FIS",
    "typ": "FIS Junior/Senior Cup",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 61.88961,
    "lon": 12.83307,
    "ungefarlig": false
@@ -101,7 +86,7 @@
    "arrangor": "Gällivare SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 67.10717,
    "lon": 20.6456,
    "ungefarlig": false
@@ -1499,6 +1484,21 @@
    "status": "Godkänt",
    "lat": 63.82566,
    "lon": 20.26307,
+   "ungefarlig": false
+  },
+  {
+   "id": 47768,
+   "namn": "Lidköpingsloppet",
+   "start": "2027-01-31",
+   "slut": "2027-01-31",
+   "plats": "Lidköping",
+   "distrikt": "Västergötland",
+   "arrangor": "Lidköpings VSK",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 58.50372,
+   "lon": 13.15764,
    "ungefarlig": false
   },
   {
