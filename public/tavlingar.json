@@ -1,21 +1,6 @@
 {
- "hamtad": "2026-12-05T11:17:14.302Z",
+ "hamtad": "2026-12-06T11:03:39.211Z",
  "tavlingar": [
-  {
-   "id": 47783,
-   "namn": "Tannbergshelgen",
-   "start": "2026-11-28",
-   "slut": "2026-11-29",
-   "plats": "Tannens Skidstadion",
-   "distrikt": "Västerbotten",
-   "arrangor": "Lycksele IF",
-   "niva": "Nordisk",
-   "typ": "Nordisk tävling",
-   "status": "Genomfört",
-   "lat": 64.5973,
-   "lon": 18.6607,
-   "ungefarlig": false
-  },
   {
    "id": 47897,
    "namn": "Smart Energy Cup och FIS junior",
@@ -26,7 +11,7 @@
    "arrangor": "Särna SK",
    "niva": "FIS",
    "typ": "FIS Junior/Senior Cup",
-   "status": "Anmälan öppen",
+   "status": "Godkänt",
    "lat": 61.88961,
    "lon": 12.83307,
    "ungefarlig": false
@@ -71,7 +56,7 @@
    "arrangor": "Matfors SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Anmälan stängd",
+   "status": "Genomfört",
    "lat": 62.34677,
    "lon": 17.01998,
    "ungefarlig": false
@@ -86,7 +71,7 @@
    "arrangor": "Gällivare SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Anmälan stängd",
+   "status": "Godkänt",
    "lat": 67.10717,
    "lon": 20.6456,
    "ungefarlig": false
@@ -1127,6 +1112,21 @@
    "ungefarlig": false
   },
   {
+   "id": 47932,
+   "namn": "OnePartnerGroup Ski Marathon Östersund",
+   "start": "2027-01-24",
+   "slut": "2027-01-24",
+   "plats": "Östersunds skidstadion",
+   "distrikt": "Jämtland-Härjedalen",
+   "arrangor": "Östersunds SK",
+   "niva": "Nationell",
+   "typ": "Motionsarrangemang",
+   "status": "Godkänt",
+   "lat": 63.19121,
+   "lon": 14.66022,
+   "ungefarlig": false
+  },
+  {
    "id": 47903,
    "namn": "Åstöloppet",
    "start": "2027-01-24",
@@ -1154,21 +1154,6 @@
    "status": "Godkänt",
    "lat": 63.82773,
    "lon": 20.34793,
-   "ungefarlig": false
-  },
-  {
-   "id": 47932,
-   "namn": "OnePartnerGroup Ski Marathon Östersund",
-   "start": "2027-01-24",
-   "slut": "2027-01-24",
-   "plats": "Östersunds skidstadion",
-   "distrikt": "Jämtland-Härjedalen",
-   "arrangor": "Östersunds SK",
-   "niva": "Nationell",
-   "typ": "Motionsarrangemang",
-   "status": "Godkänt",
-   "lat": 63.19121,
-   "lon": 14.66022,
    "ungefarlig": false
   },
   {
@@ -1499,6 +1484,21 @@
    "status": "Godkänt",
    "lat": 58.50372,
    "lon": 13.15764,
+   "ungefarlig": false
+  },
+  {
+   "id": 47992,
+   "namn": "ICA Loppet",
+   "start": "2027-01-31",
+   "slut": "2027-01-31",
+   "plats": "SCA skidstadion, Matfors",
+   "distrikt": "Medelpad",
+   "arrangor": "Matfors SK",
+   "niva": "Nationell",
+   "typ": "Motionsarrangemang",
+   "status": "Godkänt",
+   "lat": 62.34677,
+   "lon": 17.01998,
    "ungefarlig": false
   },
   {
@@ -2597,6 +2597,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48316,
+   "namn": "Intresseanmälan Folksam cup",
+   "start": "2027-03-05",
+   "slut": "2027-03-07",
+   "plats": "Boden",
+   "distrikt": null,
+   "arrangor": "Jämtland-Härjedalens Skidförbund",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 65.84026,
+   "lon": 21.63461,
+   "ungefarlig": false
+  },
+  {
    "id": 48325,
    "namn": "Anmälan riksfinal Folksam cup",
    "start": "2027-03-05",
@@ -2667,6 +2682,21 @@
    "niva": "Nationell",
    "typ": "Tävling",
    "status": "Godkänt",
+   "lat": 63.34241,
+   "lon": 13.47202,
+   "ungefarlig": false
+  },
+  {
+   "id": 48317,
+   "namn": "Intresseanmälan Ski team ungdomscup",
+   "start": "2027-03-12",
+   "slut": "2027-03-14",
+   "plats": "Järpen",
+   "distrikt": null,
+   "arrangor": "Jämtland-Härjedalens Skidförbund",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
    "lat": 63.34241,
    "lon": 13.47202,
    "ungefarlig": false
@@ -2954,21 +2984,6 @@
    "status": "Godkänt",
    "lat": 65.73179,
    "lon": 23.72489,
-   "ungefarlig": false
-  },
-  {
-   "id": 48012,
-   "namn": "Sigvard Jonssons Minne",
-   "start": "2027-03-20",
-   "slut": "2027-03-20",
-   "plats": "Rossöns IF:s skidstadion",
-   "distrikt": "Jämtland-Härjedalen",
-   "arrangor": "Rossöns IF",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 63.89744,
-   "lon": 16.36342,
    "ungefarlig": false
   },
   {
