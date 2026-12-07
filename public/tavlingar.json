@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-06T11:03:39.211Z",
+ "hamtad": "2026-12-07T12:18:06.848Z",
  "tavlingar": [
   {
    "id": 47897,
@@ -11,7 +11,7 @@
    "arrangor": "Särna SK",
    "niva": "FIS",
    "typ": "FIS Junior/Senior Cup",
-   "status": "Godkänt",
+   "status": "Genomfört",
    "lat": 61.88961,
    "lon": 12.83307,
    "ungefarlig": false
@@ -119,21 +119,6 @@
    "status": "Anmälan öppen",
    "lat": 62.36762,
    "lon": 17.31613,
-   "ungefarlig": false
-  },
-  {
-   "id": 47770,
-   "namn": "Vinterpremiären",
-   "start": "2026-12-12",
-   "slut": "2026-12-13",
-   "plats": "Matojärvi IP Kiruna",
-   "distrikt": "Norrbotten",
-   "arrangor": "IFK Kiruna",
-   "niva": "Nordisk",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 67.85954,
-   "lon": 20.23284,
    "ungefarlig": false
   },
   {
@@ -452,6 +437,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48332,
+   "namn": "Höglandsserien deltävling 1",
+   "start": "2026-12-29",
+   "slut": "2026-12-29",
+   "plats": "Parken Landsbro",
+   "distrikt": "Småland",
+   "arrangor": "Landsbro IF SK",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 57.36962,
+   "lon": 14.90132,
+   "ungefarlig": false
+  },
+  {
    "id": 47802,
    "namn": "MORAPINGLAN klassiskt",
    "start": "2027-01-02",
@@ -767,6 +767,21 @@
    "ungefarlig": false
   },
   {
+   "id": 47874,
+   "namn": "Offerdalspropagandan",
+   "start": "2027-01-16",
+   "slut": "2027-01-16",
+   "plats": "Änge, Offerdal",
+   "distrikt": "Jämtland-Härjedalen",
+   "arrangor": "Offerdals SK",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 63.45776,
+   "lon": 14.0639,
+   "ungefarlig": false
+  },
+  {
    "id": 47973,
    "namn": "SkiGo Crossen",
    "start": "2027-01-16",
@@ -929,6 +944,21 @@
    "status": "Godkänt",
    "lat": 59.36288,
    "lon": 17.96814,
+   "ungefarlig": false
+  },
+  {
+   "id": 48334,
+   "namn": "Zontävling 2",
+   "start": "2027-01-19",
+   "slut": "2027-01-19",
+   "plats": null,
+   "distrikt": "Norrbotten",
+   "arrangor": "Sävast Ski Team IF",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 65.84026,
+   "lon": 21.63461,
    "ungefarlig": false
   },
   {
@@ -1112,21 +1142,6 @@
    "ungefarlig": false
   },
   {
-   "id": 47932,
-   "namn": "OnePartnerGroup Ski Marathon Östersund",
-   "start": "2027-01-24",
-   "slut": "2027-01-24",
-   "plats": "Östersunds skidstadion",
-   "distrikt": "Jämtland-Härjedalen",
-   "arrangor": "Östersunds SK",
-   "niva": "Nationell",
-   "typ": "Motionsarrangemang",
-   "status": "Godkänt",
-   "lat": 63.19121,
-   "lon": 14.66022,
-   "ungefarlig": false
-  },
-  {
    "id": 47903,
    "namn": "Åstöloppet",
    "start": "2027-01-24",
@@ -1154,6 +1169,21 @@
    "status": "Godkänt",
    "lat": 63.82773,
    "lon": 20.34793,
+   "ungefarlig": false
+  },
+  {
+   "id": 47932,
+   "namn": "OnePartnerGroup Ski Marathon Östersund",
+   "start": "2027-01-24",
+   "slut": "2027-01-24",
+   "plats": "Östersunds skidstadion",
+   "distrikt": "Jämtland-Härjedalen",
+   "arrangor": "Östersunds SK",
+   "niva": "Nationell",
+   "typ": "Motionsarrangemang",
+   "status": "Godkänt",
+   "lat": 63.19121,
+   "lon": 14.66022,
    "ungefarlig": false
   },
   {
@@ -1457,51 +1487,6 @@
    "ungefarlig": false
   },
   {
-   "id": 47773,
-   "namn": "Umeloppet 2027",
-   "start": "2027-01-31",
-   "slut": "2027-01-31",
-   "plats": "Forslunda Gymnasiet, Umeå",
-   "distrikt": "Västerbotten",
-   "arrangor": "Västerbottens Skidveteraner",
-   "niva": "Nordisk",
-   "typ": "Nordisk tävling",
-   "status": "Godkänt",
-   "lat": 63.82566,
-   "lon": 20.26307,
-   "ungefarlig": false
-  },
-  {
-   "id": 47768,
-   "namn": "Lidköpingsloppet",
-   "start": "2027-01-31",
-   "slut": "2027-01-31",
-   "plats": "Lidköping",
-   "distrikt": "Västergötland",
-   "arrangor": "Lidköpings VSK",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 58.50372,
-   "lon": 13.15764,
-   "ungefarlig": false
-  },
-  {
-   "id": 47992,
-   "namn": "ICA Loppet",
-   "start": "2027-01-31",
-   "slut": "2027-01-31",
-   "plats": "SCA skidstadion, Matfors",
-   "distrikt": "Medelpad",
-   "arrangor": "Matfors SK",
-   "niva": "Nationell",
-   "typ": "Motionsarrangemang",
-   "status": "Godkänt",
-   "lat": 62.34677,
-   "lon": 17.01998,
-   "ungefarlig": false
-  },
-  {
    "id": 48272,
    "namn": "Distriktstävling 2",
    "start": "2027-02-02",
@@ -1514,6 +1499,21 @@
    "status": "Anmälan öppen",
    "lat": 59.71355,
    "lon": 14.16803,
+   "ungefarlig": false
+  },
+  {
+   "id": 48336,
+   "namn": "Zontävling 3",
+   "start": "2027-02-02",
+   "slut": "2027-02-02",
+   "plats": "Sävast",
+   "distrikt": "Norrbotten",
+   "arrangor": "Sävast Ski Team IF",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 65.76166,
+   "lon": 21.75102,
    "ungefarlig": false
   },
   {
@@ -1661,7 +1661,7 @@
    "arrangor": "Åsarna IK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 62.44517,
    "lon": 13.86282,
    "ungefarlig": false
@@ -2597,21 +2597,6 @@
    "ungefarlig": false
   },
   {
-   "id": 48316,
-   "namn": "Intresseanmälan Folksam cup",
-   "start": "2027-03-05",
-   "slut": "2027-03-07",
-   "plats": "Boden",
-   "distrikt": null,
-   "arrangor": "Jämtland-Härjedalens Skidförbund",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 65.84026,
-   "lon": 21.63461,
-   "ungefarlig": false
-  },
-  {
    "id": 48325,
    "namn": "Anmälan riksfinal Folksam cup",
    "start": "2027-03-05",
@@ -2682,21 +2667,6 @@
    "niva": "Nationell",
    "typ": "Tävling",
    "status": "Godkänt",
-   "lat": 63.34241,
-   "lon": 13.47202,
-   "ungefarlig": false
-  },
-  {
-   "id": 48317,
-   "namn": "Intresseanmälan Ski team ungdomscup",
-   "start": "2027-03-12",
-   "slut": "2027-03-14",
-   "plats": "Järpen",
-   "distrikt": null,
-   "arrangor": "Jämtland-Härjedalens Skidförbund",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
    "lat": 63.34241,
    "lon": 13.47202,
    "ungefarlig": false
@@ -2834,6 +2804,21 @@
    "status": "Godkänt",
    "lat": 67.64689,
    "lon": 21.09349,
+   "ungefarlig": false
+  },
+  {
+   "id": 48337,
+   "namn": "Zontävling 4",
+   "start": "2027-03-18",
+   "slut": "2027-03-18",
+   "plats": null,
+   "distrikt": "Norrbotten",
+   "arrangor": "Sävast Ski Team IF",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 65.84026,
+   "lon": 21.63461,
    "ungefarlig": false
   },
   {

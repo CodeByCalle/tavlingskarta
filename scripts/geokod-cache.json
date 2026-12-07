@@ -1013,6 +1013,23 @@
     }
   ],
   "Kygelvallen (Edsbyn)": [],
+  "Landsbro": [
+    {
+      "lat": 57.36962,
+      "lon": 14.90132,
+      "namn": "Landsbro, Vetlanda kommun, Jönköpings län, 570 12, Sverige"
+    },
+    {
+      "lat": 57.19308,
+      "lon": 15.15389,
+      "namn": "Landsbro, Vetlanda kommun, Jönköpings län, 574 76, Sverige"
+    },
+    {
+      "lat": 56.20505,
+      "lon": 15.18425,
+      "namn": "Landsbro, Hjälmserydsvägen, Ronneby, Ronneby kommun, Blekinge län, 372 90, Sverige"
+    }
+  ],
   "Lassalyckan Ulricehamn": [
     {
       "lat": 57.78578,
@@ -1377,6 +1394,7 @@
     }
   ],
   "Pagla skidstadium": [],
+  "Parken Landsbro": [],
   "Pumpen": [
     {
       "lat": 58.55963,
@@ -1776,6 +1794,25 @@
       "lat": 61.03302,
       "lon": 14.73365,
       "namn": "Sälen, Mora kommun, Dalarnas län, Sverige"
+    }
+  ],
+  "Sävast   Team": [
+    {
+      "lat": 65.77387,
+      "lon": 21.71304,
+      "namn": "Skidstuga Sävast Ski Team, Kryddvägen, Källdal, Sävast, Bodens kommun, Norrbottens län, 961 47, Sverige"
+    }
+  ],
+  "Sävast": [
+    {
+      "lat": 65.76166,
+      "lon": 21.75102,
+      "namn": "Sävast, Bodens kommun, Norrbottens län, 961 47, Sverige"
+    },
+    {
+      "lat": 65.76219,
+      "lon": 21.767,
+      "namn": "Sävast, Jutevägen, Sävast, Bodens kommun, Norrbottens län, 961 93, Sverige"
     }
   ],
   "Södra Berget Sundsvall": [
