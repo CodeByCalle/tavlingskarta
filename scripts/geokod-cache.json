@@ -1472,6 +1472,58 @@
       "namn": "Riksskidstadion, Lugnet, Lilla Hälla, Falun, Falu kommun, Dalarnas län, 791 31, Sverige"
     }
   ],
+  "Rocklunda Västerås": [
+    {
+      "lat": 59.63164,
+      "lon": 16.52859,
+      "namn": "Rocklunda gård, Aroslund, Västerås, Västerås kommun, Västmanlands län, 722 23, Sverige"
+    },
+    {
+      "lat": 59.62569,
+      "lon": 16.52556,
+      "namn": "Rocklundagatan, Aroslund, Västerås, Västerås kommun, Västmanlands län, 722 17, Sverige"
+    },
+    {
+      "lat": 59.62345,
+      "lon": 16.5307,
+      "namn": "Rocklundagatan, Aroslund, Västerås, Västerås kommun, Västmanlands län, 722 17, Sverige"
+    },
+    {
+      "lat": 59.62867,
+      "lon": 16.52994,
+      "namn": "Friskis & Svettis Rocklunda, Pontus Widèns väg, Vega, Västerås, Västerås kommun, Västmanlands län, 722 18, Sverige"
+    },
+    {
+      "lat": 59.63199,
+      "lon": 16.53182,
+      "namn": "Rocklunda norra, Vasagatan, Vega, Västerås, Västerås kommun, Västmanlands län, 722 23, Sverige"
+    },
+    {
+      "lat": 59.62778,
+      "lon": 16.53383,
+      "namn": "Rocklunda södra, Vasagatan, Vega, Västerås, Västerås kommun, Västmanlands län, 722 18, Sverige"
+    },
+    {
+      "lat": 59.6269,
+      "lon": 16.53301,
+      "namn": "Rocklunda Laddregion Mälardalen, Jägmovägen, Vega, Västerås, Västerås kommun, Västmanlands län, 722 18, Sverige"
+    },
+    {
+      "lat": 59.63256,
+      "lon": 16.53211,
+      "namn": "Rocklunda norra, Vasagatan, Södra Gryta, Västerås, Västerås kommun, Västmanlands län, 722 23, Sverige"
+    },
+    {
+      "lat": 59.62692,
+      "lon": 16.53303,
+      "namn": "Laddregion Mälardalen Rocklunda S350, Jägmovägen, Vega, Västerås, Västerås kommun, Västmanlands län, 722 18, Sverige"
+    },
+    {
+      "lat": 59.6284,
+      "lon": 16.5309,
+      "namn": "Friskis&Svettis Rocklunda, Pontus Widèns väg, Vega, Västerås, Västerås kommun, Västmanlands län, 722 18, Sverige"
+    }
+  ],
   "Rossöns IF:s skidstadion": [],
   "Rossöns": [
     {
@@ -1794,6 +1846,13 @@
       "lat": 61.03302,
       "lon": 14.73365,
       "namn": "Sälen, Mora kommun, Dalarnas län, Sverige"
+    }
+  ],
+  "Sätra Skidstadion": [
+    {
+      "lat": 59.84329,
+      "lon": 16.496,
+      "namn": "Sätra Skidstadion, U 771, Gubbvad, Sala kommun, Västmanlands län, 733 95, Sverige"
     }
   ],
   "Sävast   Team": [
@@ -2149,6 +2208,13 @@
       "namn": "Vintertorp, Ski bridge, Leran, Sunne, Sunne kommun, Värmlands län, 686 35, Sverige"
     }
   ],
+  "Vreta kloster golfklubb": [
+    {
+      "lat": 58.52889,
+      "lon": 15.51259,
+      "namn": "Vreta Kloster golfklubb, Hällestadsvägen, Veda, Vreta kloster, Ljungsbro, Linköpings kommun, Östergötlands län, 585 71, Sverige"
+    }
+  ],
   "Vännäs": [
     {
       "lat": 63.95,
@@ -2208,6 +2274,13 @@
       "lat": 63.45776,
       "lon": 14.0639,
       "namn": "ICA Änge, 20, Centralvägen, Högkläppen, Änge, Krokoms kommun, Jämtlands län, Sverige"
+    }
+  ],
+  "Åbyvallen, Valbo": [
+    {
+      "lat": 60.65184,
+      "lon": 17.03781,
+      "namn": "Åbyvallen, Åbyforsvägen, Åby, Åbygård, Valbo, Gävle kommun, Gävleborgs län, 818 33, Sverige"
     }
   ],
   "Ågesta, Stockholm": [
