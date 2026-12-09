@@ -1643,6 +1643,7 @@
     }
   ],
   "Skidstadion Stugun": [],
+  "Skidstadion Venjan": [],
   "Skidstadion, Backe": [],
   "Skidstavallen, Gävle": [
     {
@@ -1654,6 +1655,18 @@
       "lat": 60.70912,
       "lon": 17.18542,
       "namn": "Skidstavallen, Skidstavägen, Hille, Gävle kommun, Gävleborgs län, 806 47, Sverige"
+    }
+  ],
+  "Skogsvallen, Storvreta": [
+    {
+      "lat": 59.95348,
+      "lon": 17.71188,
+      "namn": "Skogsvallen, 15, Skogsvallsvägen, Storvreta, Uppsala kommun, Uppsala län, 743 40, Sverige"
+    },
+    {
+      "lat": 59.95502,
+      "lon": 17.71155,
+      "namn": "Skogsvallen, Skogsvallsvägen, Storvreta, Uppsala kommun, Uppsala län, 743 40, Sverige"
     }
   ],
   "Skogså": [
@@ -1839,6 +1852,14 @@
       "lat": 65.55991,
       "lon": 17.59229,
       "namn": "Norr-Svergorberget, Sorsele, Grans sameby, Västerbottens län, 924 31, Sverige"
+    }
+  ],
+  "Sya Skidstadion": [],
+  "Sya": [
+    {
+      "lat": 58.33473,
+      "lon": 15.22308,
+      "namn": "Sya, Mjölby kommun, Östergötlands län, 595 96, Sverige"
     }
   ],
   "Sälen-Mora": [
@@ -2186,6 +2207,18 @@
       "lat": 60.16406,
       "lon": 17.60765,
       "namn": "Vendel, Tierps kommun, Uppsala län, 748 94, Sverige"
+    }
+  ],
+  "Venjan": [
+    {
+      "lat": 60.95275,
+      "lon": 13.91092,
+      "namn": "Venjan, Mora kommun, Dalarnas län, 792 93, Sverige"
+    },
+    {
+      "lat": 60.95246,
+      "lon": 13.91013,
+      "namn": "Venjan, Limavägen, Tjärkarlbacken, Venjan, Mora kommun, Dalarnas län, 792 93, Sverige"
     }
   ],
   "Vindeln": [
