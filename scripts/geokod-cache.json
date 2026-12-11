@@ -1317,6 +1317,23 @@
       "namn": "Lövhult, 31;40;47, Stackeryd, Nässjö, Nässjö kommun, Jönköpings län, 571 29, Sverige"
     }
   ],
+  "Olympia, Bredbyn": [
+    {
+      "lat": 63.44473,
+      "lon": 18.10509,
+      "namn": "Olympia, 1, Olympiavägen, Näsfors, Västerfannbyn, Bredbyn, Anundsjö distrikt, Örnsköldsviks kommun, Västernorrlands län, 895 30, Sverige"
+    },
+    {
+      "lat": 63.44565,
+      "lon": 18.10437,
+      "namn": "Olympia, Olympiavägen, Näsfors, Västerfannbyn, Bredbyn, Anundsjö distrikt, Örnsköldsviks kommun, Västernorrlands län, 895 30, Sverige"
+    },
+    {
+      "lat": 63.44713,
+      "lon": 18.10676,
+      "namn": "Olympiavägen, Näsfors, Västerfannbyn, Bredbyn, Anundsjö distrikt, Örnsköldsviks kommun, Västernorrlands län, 895 30, Sverige"
+    }
+  ],
   "Olympia. Bredbyn": [
     {
       "lat": 63.44473,
@@ -1610,6 +1627,59 @@
   "Röjsmon": [],
   "Röjsmon, Järpen": [],
   "SCA skidstadion, Matfors": [],
+  "Saltsjöbadens Skidarena": [],
+  "Saltsjöbadens": [
+    {
+      "lat": 59.27802,
+      "lon": 18.28185,
+      "namn": "Saltsjöbadens Samskola, Samskolevägen, Saltsjöbaden, Nacka kommun, Stockholms län, 133 34, Sverige"
+    },
+    {
+      "lat": 59.27375,
+      "lon": 18.30724,
+      "namn": "Saltsjöbadens sjukhus, 2, Rösundavägen, Saltsjöbaden, Nacka kommun, Stockholms län, 133 36, Sverige"
+    },
+    {
+      "lat": 59.27493,
+      "lon": 18.3172,
+      "namn": "Saltsjöbadens friluftsbad, Saltsjöbaden, Nacka kommun, Stockholms län, Sverige"
+    },
+    {
+      "lat": 59.27939,
+      "lon": 18.29188,
+      "namn": "Saltsjöbadens Kyrkplan, Tattby, Saltsjöbaden, Nacka kommun, Stockholms län, 133 34, Sverige"
+    },
+    {
+      "lat": 59.2841,
+      "lon": 18.26603,
+      "namn": "Saltsjöbadens Golfklubb, Kvarntorpsvägen, Saltsjöbaden, Nacka kommun, Stockholms län, 133 21, Sverige"
+    },
+    {
+      "lat": 59.27739,
+      "lon": 18.28137,
+      "namn": "Saltsjöbadens ishall, Samskolevägen, Saltsjöbaden, Nacka kommun, Stockholms län, 133 34, Sverige"
+    },
+    {
+      "lat": 59.28305,
+      "lon": 18.26736,
+      "namn": "Saltsjöbadens golfklubb, Kvarntorpsvägen, Fisksätra, Nacka kommun, Stockholms län, 133 21, Sverige"
+    },
+    {
+      "lat": 59.28544,
+      "lon": 18.27601,
+      "namn": "Parkering Saltsjöbadens centrum, Torggatan, Neglinge, Boo, Nacka kommun, Stockholms län, 133 31, Sverige"
+    },
+    {
+      "lat": 59.27972,
+      "lon": 18.29186,
+      "namn": "Saltsjöbadens församlingshem, 2, Saltsjöbadens Kyrkplan, Tattby, Saltsjöbaden, Nacka kommun, Stockholms län, 133 34, Sverige"
+    },
+    {
+      "lat": 59.28598,
+      "lon": 18.28084,
+      "namn": "Fd Saltsjöbadens köpings kommunalhus, 54, Byvägen, Neglinge, Saltsjöbaden, Nacka kommun, Stockholms län, 133 34, Sverige"
+    }
+  ],
   "Sibo, Kilafors": [
     {
       "lat": 61.21644,
@@ -1635,6 +1705,7 @@
       "namn": "Skellefteå kommun, Västerbottens län, Sverige"
     }
   ],
+  "Skidarena": [],
   "Skidome Serneke Arena - Göteborg": [],
   "Skidome": [
     {

@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-10T17:25:11.673Z",
+ "hamtad": "2026-12-11T18:48:28.909Z",
  "tavlingar": [
   {
    "id": 47897,
@@ -161,7 +161,7 @@
    "arrangor": "Stockviks SF",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 62.36762,
    "lon": 17.31613,
    "ungefarlig": false
@@ -386,7 +386,7 @@
    "arrangor": "Sollefteå Skidor IF",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 63.15548,
    "lon": 17.22783,
    "ungefarlig": false
@@ -611,7 +611,7 @@
    "arrangor": "Borås SK",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 57.7403,
    "lon": 13.00069,
    "ungefarlig": false
@@ -659,36 +659,6 @@
    "status": "Godkänt",
    "lat": 61.21673,
    "lon": 14.54012,
-   "ungefarlig": false
-  },
-  {
-   "id": 48087,
-   "namn": "BIK Skidspel",
-   "start": "2027-01-10",
-   "slut": "2027-01-10",
-   "plats": "Bondsjöhöjdens IP",
-   "distrikt": "Ångermanland",
-   "arrangor": "Bondsjöhöjdens IK",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 62.64234,
-   "lon": 17.89927,
-   "ungefarlig": false
-  },
-  {
-   "id": 48088,
-   "namn": "BIK Stafetten",
-   "start": "2027-01-10",
-   "slut": "2027-01-10",
-   "plats": "Bondsjöhöjdens IP",
-   "distrikt": "Ångermanland",
-   "arrangor": "Bondsjöhöjdens IK",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 62.64234,
-   "lon": 17.89927,
    "ungefarlig": false
   },
   {
@@ -1005,6 +975,21 @@
    "lat": 63,
    "lon": 14,
    "ungefarlig": true
+  },
+  {
+   "id": 48391,
+   "namn": "Sprintcupen del 1",
+   "start": "2027-01-21",
+   "slut": "2027-01-21",
+   "plats": "Olympia, Bredbyn",
+   "distrikt": "Ångermanland",
+   "arrangor": "Anundsjö IF",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 63.44473,
+   "lon": 18.10509,
+   "ungefarlig": false
   },
   {
    "id": 47855,
@@ -1454,6 +1439,21 @@
    "status": "Anmälan öppen",
    "lat": 57.78578,
    "lon": 13.43651,
+   "ungefarlig": false
+  },
+  {
+   "id": 47984,
+   "namn": "Timråspelen 2027",
+   "start": "2027-01-30",
+   "slut": "2027-01-30",
+   "plats": "Skönviksbergets friluftscentrum",
+   "distrikt": "Medelpad",
+   "arrangor": "Timrå SOK",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 62.49221,
+   "lon": 17.29954,
    "ungefarlig": false
   },
   {
@@ -1961,7 +1961,7 @@
    "arrangor": "Tidaholm SOK Sisu",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 58.18037,
    "lon": 13.9597,
    "ungefarlig": false
@@ -2096,7 +2096,7 @@
    "arrangor": "Vreta Skid o MK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 58.52889,
    "lon": 15.51259,
    "ungefarlig": false
@@ -2867,6 +2867,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48379,
+   "namn": "Saltis Snabbaste",
+   "start": "2027-03-13",
+   "slut": "2027-03-13",
+   "plats": "Saltsjöbadens Skidarena",
+   "distrikt": "Stockholm",
+   "arrangor": "Saltsjöbadens IF",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 59.27802,
+   "lon": 18.28185,
+   "ungefarlig": false
+  },
+  {
    "id": 48128,
    "namn": "Hallbyjakten",
    "start": "2027-03-14",
@@ -2879,21 +2894,6 @@
    "status": "Godkänt",
    "lat": 57.78604,
    "lon": 14.08528,
-   "ungefarlig": false
-  },
-  {
-   "id": 47769,
-   "namn": "Skatamarksloppet",
-   "start": "2027-03-14",
-   "slut": "2027-03-14",
-   "plats": "Skogså",
-   "distrikt": "Norrbotten",
-   "arrangor": "Skogså IF",
-   "niva": "Nordisk",
-   "typ": "Nordisk tävling",
-   "status": "Godkänt",
-   "lat": 65.87463,
-   "lon": 21.87682,
    "ungefarlig": false
   },
   {
