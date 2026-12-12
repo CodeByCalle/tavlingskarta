@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-11T18:48:28.909Z",
+ "hamtad": "2026-12-12T17:29:10.932Z",
  "tavlingar": [
   {
    "id": 47897,
@@ -14,51 +14,6 @@
    "status": "Genomfört",
    "lat": 61.88961,
    "lon": 12.83307,
-   "ungefarlig": false
-  },
-  {
-   "id": 47760,
-   "namn": "Dundretspelen",
-   "start": "2026-12-05",
-   "slut": "2026-12-05",
-   "plats": null,
-   "distrikt": "Norrbotten",
-   "arrangor": "Gällivare SK",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Anmälan stängd",
-   "lat": 67.10717,
-   "lon": 20.6456,
-   "ungefarlig": false
-  },
-  {
-   "id": 47791,
-   "namn": "Decemberloppet",
-   "start": "2026-12-05",
-   "slut": "2026-12-05",
-   "plats": "Nydala",
-   "distrikt": "Västerbotten",
-   "arrangor": "IFK Umeå",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Anmälan stängd",
-   "lat": 63.82773,
-   "lon": 20.34793,
-   "ungefarlig": false
-  },
-  {
-   "id": 47991,
-   "namn": "För USM - Hälsingslandssparbank",
-   "start": "2026-12-05",
-   "slut": "2026-12-05",
-   "plats": "SCA skidstadion, Matfors",
-   "distrikt": "Medelpad",
-   "arrangor": "Matfors SK",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Genomfört",
-   "lat": 62.34677,
-   "lon": 17.01998,
    "ungefarlig": false
   },
   {
@@ -107,6 +62,21 @@
    "ungefarlig": false
   },
   {
+   "id": 47816,
+   "namn": "Skelleftespelen",
+   "start": "2026-12-12",
+   "slut": "2026-12-12",
+   "plats": "Impilo Skidstadion",
+   "distrikt": "Västerbotten",
+   "arrangor": "Skellefteå SK",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Genomfört",
+   "lat": 64.75202,
+   "lon": 20.95934,
+   "ungefarlig": false
+  },
+  {
    "id": 47904,
    "namn": "Kallastafetten",
    "start": "2026-12-12",
@@ -119,21 +89,6 @@
    "status": "Anmälan stängd",
    "lat": 62.36762,
    "lon": 17.31613,
-   "ungefarlig": false
-  },
-  {
-   "id": 47816,
-   "namn": "Skelleftespelen",
-   "start": "2026-12-12",
-   "slut": "2026-12-12",
-   "plats": "Impilo Skidstadion",
-   "distrikt": "Västerbotten",
-   "arrangor": "Skellefteå SK",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Anmälan stängd",
-   "lat": 64.75202,
-   "lon": 20.95934,
    "ungefarlig": false
   },
   {
@@ -176,7 +131,7 @@
    "arrangor": "Borås GIF",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 57.72108,
    "lon": 12.94074,
    "ungefarlig": false
@@ -251,7 +206,7 @@
    "arrangor": "Svenska Skidförbundet",
    "niva": "FIS",
    "typ": "Skandinavisk Cup",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 61.68035,
    "lon": 14.10131,
    "ungefarlig": false
@@ -261,14 +216,14 @@
    "namn": "Kvällscupen SAIK",
    "start": "2026-12-18",
    "slut": "2026-12-18",
-   "plats": "Skidome Serneke Arena - Göteborg",
+   "plats": "Hindås Skidstadion",
    "distrikt": "Göteborg",
    "arrangor": "Sävedalens AIK",
    "niva": "Distrikt",
    "typ": "Tävling",
    "status": "Anmälan öppen",
-   "lat": 57.70723,
-   "lon": 11.96702,
+   "lat": 57.70282,
+   "lon": 12.45119,
    "ungefarlig": false
   },
   {
@@ -692,6 +647,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48401,
+   "namn": "Höglandsserien deltävling 2",
+   "start": "2027-01-13",
+   "slut": "2027-01-13",
+   "plats": "Parken Landsbro",
+   "distrikt": "Småland",
+   "arrangor": "Hvetlanda SK",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 57.36962,
+   "lon": 14.90132,
+   "ungefarlig": false
+  },
+  {
    "id": 48144,
    "namn": "Länsförsäkringar cup, deltävling 1",
    "start": "2027-01-14",
@@ -1007,6 +977,21 @@
    "ungefarlig": false
   },
   {
+   "id": 47792,
+   "namn": "Stora Vildmannaloppet",
+   "start": "2027-01-23",
+   "slut": "2027-01-23",
+   "plats": "Nydala",
+   "distrikt": "Västerbotten",
+   "arrangor": "IFK Umeå",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 63.82773,
+   "lon": 20.34793,
+   "ungefarlig": false
+  },
+  {
    "id": 47786,
    "namn": "Hestra Skidultra",
    "start": "2027-01-23",
@@ -1034,21 +1019,6 @@
    "status": "Godkänt",
    "lat": 63.19121,
    "lon": 14.66022,
-   "ungefarlig": false
-  },
-  {
-   "id": 47792,
-   "namn": "Stora Vildmannaloppet",
-   "start": "2027-01-23",
-   "slut": "2027-01-23",
-   "plats": "Nydala",
-   "distrikt": "Västerbotten",
-   "arrangor": "IFK Umeå",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 63.82773,
-   "lon": 20.34793,
    "ungefarlig": false
   },
   {
@@ -1454,6 +1424,36 @@
    "status": "Godkänt",
    "lat": 62.49221,
    "lon": 17.29954,
+   "ungefarlig": false
+  },
+  {
+   "id": 48003,
+   "namn": "Renrajden",
+   "start": "2027-01-30",
+   "slut": "2027-01-30",
+   "plats": "Ormberget",
+   "distrikt": "Norrbotten",
+   "arrangor": "OK Renen",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 65.73179,
+   "lon": 23.72489,
+   "ungefarlig": false
+  },
+  {
+   "id": 48131,
+   "namn": "Kilsbergsloppet 2026",
+   "start": "2027-01-30",
+   "slut": "2027-01-30",
+   "plats": "Ånnaboda",
+   "distrikt": "Örebro Län",
+   "arrangor": "Garphyttans IF",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 59.33642,
+   "lon": 14.92832,
    "ungefarlig": false
   },
   {
