@@ -911,6 +911,13 @@
       "namn": "Jokkmokk, Jokkmokks kommun, Norrbottens län, 962 85, Sverige"
     }
   ],
+  "Järbo IP": [
+    {
+      "lat": 60.71287,
+      "lon": 16.58788,
+      "namn": "Gamla IP Fotbollsplan, Gullsjövägen, Kådfallet, Järbo, Sandvikens kommun, Gävleborgs län, 811 70, Sverige"
+    }
+  ],
   "Järpen, Röjsmon": [],
   "Järpen": [
     {
@@ -2244,6 +2251,38 @@
       "namn": "Umeå kommun, Västerbottens län, Sverige"
     }
   ],
+  "Valbo": [
+    {
+      "lat": 60.64478,
+      "lon": 17.01228,
+      "namn": "Valbo, Gävle kommun, Gävleborgs län, 818 31, Sverige"
+    },
+    {
+      "lat": 57.28078,
+      "lon": 16.06707,
+      "namn": "Valbo, Oskarshamns kommun, Kalmar län, Sverige"
+    },
+    {
+      "lat": 63.90249,
+      "lon": 19.63879,
+      "namn": "Valbo, Bojnäs, Vännäs kommun, Västerbottens län, 911 34, Sverige"
+    },
+    {
+      "lat": 62.88101,
+      "lon": 18.0355,
+      "namn": "Valbo, Milstabbarna, Nora distrikt, Kramfors kommun, Västernorrlands län, 872 98, Sverige"
+    },
+    {
+      "lat": 59.74623,
+      "lon": 16.06235,
+      "namn": "Vålbo, Surahammars kommun, Västmanlands län, Sverige"
+    },
+    {
+      "lat": 58.5002,
+      "lon": 11.81982,
+      "namn": "Valbo-Ryrs distrikt, Valbo-Ryr, Munkedals kommun, Västra Götalands län, Sverige"
+    }
+  ],
   "Vedbobacken Västerås": [
     {
       "lat": 59.6244,
@@ -2472,6 +2511,13 @@
       "lat": 62.47062,
       "lon": 17.14872,
       "namn": "Ånäsparken, Sättna kommundel, Sättna distrikt, Sundsvalls kommun, Västernorrlands län, Sverige"
+    }
+  ],
+  "Årsunda IP": [
+    {
+      "lat": 60.50583,
+      "lon": 16.73792,
+      "namn": "Årsunda IP, Främlingshemsvägen, Kilen, Berga, Nordanåker, Sandvikens kommun, Gävleborgs län, 811 99, Sverige"
     }
   ],
   "Ås Hovängen": [],

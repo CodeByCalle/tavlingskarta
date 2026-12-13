@@ -1,36 +1,6 @@
 {
- "hamtad": "2026-12-12T17:29:10.932Z",
+ "hamtad": "2026-12-13T16:46:35.580Z",
  "tavlingar": [
-  {
-   "id": 47897,
-   "namn": "Smart Energy Cup och FIS junior",
-   "start": "2026-12-04",
-   "slut": "2026-12-06",
-   "plats": "Idre Fjäll",
-   "distrikt": "Dalarna",
-   "arrangor": "Särna SK",
-   "niva": "FIS",
-   "typ": "FIS Junior/Senior Cup",
-   "status": "Genomfört",
-   "lat": 61.88961,
-   "lon": 12.83307,
-   "ungefarlig": false
-  },
-  {
-   "id": 48164,
-   "namn": "Dundretspelen",
-   "start": "2026-12-06",
-   "slut": "2026-12-06",
-   "plats": "Hellnerstadion",
-   "distrikt": "Norrbotten",
-   "arrangor": "Gällivare SK",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 67.10717,
-   "lon": 20.6456,
-   "ungefarlig": false
-  },
   {
    "id": 48276,
    "namn": "Boxholms touren",
@@ -152,6 +122,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48300,
+   "namn": "Kvällscupen SAIK",
+   "start": "2026-12-17",
+   "slut": "2026-12-17",
+   "plats": "Hindås Skidstadion",
+   "distrikt": "Göteborg",
+   "arrangor": "Sävedalens AIK",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 57.70282,
+   "lon": 12.45119,
+   "ungefarlig": false
+  },
+  {
    "id": 48306,
    "namn": "Kretstävling Falu IK",
    "start": "2026-12-17",
@@ -209,21 +194,6 @@
    "status": "Anmälan stängd",
    "lat": 61.68035,
    "lon": 14.10131,
-   "ungefarlig": false
-  },
-  {
-   "id": 48300,
-   "namn": "Kvällscupen SAIK",
-   "start": "2026-12-18",
-   "slut": "2026-12-18",
-   "plats": "Hindås Skidstadion",
-   "distrikt": "Göteborg",
-   "arrangor": "Sävedalens AIK",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 57.70282,
-   "lon": 12.45119,
    "ungefarlig": false
   },
   {
@@ -614,6 +584,36 @@
    "status": "Godkänt",
    "lat": 61.21673,
    "lon": 14.54012,
+   "ungefarlig": false
+  },
+  {
+   "id": 48087,
+   "namn": "BIK Skidspel",
+   "start": "2027-01-10",
+   "slut": "2027-01-10",
+   "plats": "Bondsjöhöjdens IP",
+   "distrikt": "Ångermanland",
+   "arrangor": "Bondsjöhöjdens IK",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 62.64234,
+   "lon": 17.89927,
+   "ungefarlig": false
+  },
+  {
+   "id": 48088,
+   "namn": "ICA Sprinten",
+   "start": "2027-01-10",
+   "slut": "2027-01-10",
+   "plats": "Bondsjöhöjdens IP",
+   "distrikt": "Ångermanland",
+   "arrangor": "Bondsjöhöjdens IK",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 62.64234,
+   "lon": 17.89927,
    "ungefarlig": false
   },
   {
@@ -1277,6 +1277,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48344,
+   "namn": "ValboRacet",
+   "start": "2027-01-24",
+   "slut": "2027-01-24",
+   "plats": "Valbo",
+   "distrikt": "Gästrikland",
+   "arrangor": "Valbo AIF",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 60.65184,
+   "lon": 17.03781,
+   "ungefarlig": false
+  },
+  {
    "id": 48307,
    "namn": "Stångtjärnsloppet 2027",
    "start": "2027-01-25",
@@ -1439,21 +1454,6 @@
    "status": "Anmälan öppen",
    "lat": 65.73179,
    "lon": 23.72489,
-   "ungefarlig": false
-  },
-  {
-   "id": 48131,
-   "namn": "Kilsbergsloppet 2026",
-   "start": "2027-01-30",
-   "slut": "2027-01-30",
-   "plats": "Ånnaboda",
-   "distrikt": "Örebro Län",
-   "arrangor": "Garphyttans IF",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 59.33642,
-   "lon": 14.92832,
    "ungefarlig": false
   },
   {
@@ -1769,6 +1769,21 @@
    "status": "Godkänt",
    "lat": 59.76885,
    "lon": 12.36687,
+   "ungefarlig": false
+  },
+  {
+   "id": 48351,
+   "namn": "Årsunda XC-weekend",
+   "start": "2027-02-06",
+   "slut": "2027-02-07",
+   "plats": "Årsunda IP",
+   "distrikt": "Gästrikland",
+   "arrangor": "Årsunda IF",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 60.50583,
+   "lon": 16.73792,
    "ungefarlig": false
   },
   {
@@ -2129,6 +2144,21 @@
    "status": "Godkänt",
    "lat": 61.13511,
    "lon": 13.95903,
+   "ungefarlig": false
+  },
+  {
+   "id": 48345,
+   "namn": "Järborundan",
+   "start": "2027-02-13",
+   "slut": "2027-02-13",
+   "plats": "Järbo IP",
+   "distrikt": "Gästrikland",
+   "arrangor": "Järbo IF",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 60.71287,
+   "lon": 16.58788,
    "ungefarlig": false
   },
   {
@@ -2867,18 +2897,33 @@
    "ungefarlig": false
   },
   {
-   "id": 48379,
-   "namn": "Saltis Snabbaste",
-   "start": "2027-03-13",
-   "slut": "2027-03-13",
-   "plats": "Saltsjöbadens Skidarena",
-   "distrikt": "Stockholm",
-   "arrangor": "Saltsjöbadens IF",
-   "niva": "Nationell",
-   "typ": "Tävling",
+   "id": 47758,
+   "namn": "Rymmarloppet",
+   "start": "2027-03-14",
+   "slut": "2027-03-14",
+   "plats": "Arvidsjaur",
+   "distrikt": "Norrbotten",
+   "arrangor": "IFK Arvidsjaur Skidor",
+   "niva": "Nordisk",
+   "typ": "Nordisk tävling",
    "status": "Godkänt",
-   "lat": 59.27802,
-   "lon": 18.28185,
+   "lat": 65.66667,
+   "lon": 19.25,
+   "ungefarlig": false
+  },
+  {
+   "id": 47769,
+   "namn": "Skatamarksloppet",
+   "start": "2027-03-14",
+   "slut": "2027-03-14",
+   "plats": "Skogså",
+   "distrikt": "Norrbotten",
+   "arrangor": "Skogså IF",
+   "niva": "Nordisk",
+   "typ": "Nordisk tävling",
+   "status": "Godkänt",
+   "lat": 65.87463,
+   "lon": 21.87682,
    "ungefarlig": false
   },
   {
