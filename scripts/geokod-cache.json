@@ -863,6 +863,18 @@
       "namn": "Hällefors, Hällefors kommun, Örebro län, 712 30, Sverige"
     }
   ],
+  "Högbo Bruk Sandviken": [
+    {
+      "lat": 60.66906,
+      "lon": 16.81815,
+      "namn": "Högbo Bruk, Högbo, Sandvikens kommun, Gävleborgs län, 811 92, Sverige"
+    },
+    {
+      "lat": 60.67104,
+      "lon": 16.81084,
+      "namn": "Högbo Bruk (norra nerfarten), Hans Hiertas väg, Högbo, Sandvikens kommun, Gävleborgs län, 811 92, Sverige"
+    }
+  ],
   "Högbo Bruk": [
     {
       "lat": 60.66906,
@@ -873,6 +885,58 @@
       "lat": 60.67104,
       "lon": 16.81084,
       "namn": "Högbo Bruk (norra nerfarten), Hans Hiertas väg, Högbo, Sandvikens kommun, Gävleborgs län, 811 92, Sverige"
+    }
+  ],
+  "Högbo": [
+    {
+      "lat": 60.66954,
+      "lon": 16.80679,
+      "namn": "Högbo, Sandvikens kommun, Gävleborgs län, 811 92, Sverige"
+    },
+    {
+      "lat": 56.17316,
+      "lon": 15.63549,
+      "namn": "Högbo, Karlskrona, Karlskrona kommun, Blekinge län, 371 23, Sverige"
+    },
+    {
+      "lat": 57.96864,
+      "lon": 15.09035,
+      "namn": "Högbo, Hestra, Ydre kommun, Östergötlands län, Sverige"
+    },
+    {
+      "lat": 59.89696,
+      "lon": 16.44366,
+      "namn": "Högbo, Sala kommun, Västmanlands län, 733 95, Sverige"
+    },
+    {
+      "lat": 59.92963,
+      "lon": 17.17732,
+      "namn": "Högbo, Björknäs, Uppsala kommun, Uppsala län, 744 97, Sverige"
+    },
+    {
+      "lat": 58.11895,
+      "lon": 15.4535,
+      "namn": "Högbo, Amundebo, Ulrika, Linköpings kommun, Östergötlands län, 590 53, Sverige"
+    },
+    {
+      "lat": 59.1071,
+      "lon": 17.4324,
+      "namn": "Högbo, Ensta, Södertälje, Södertälje kommun, Stockholms län, 153 95, Sverige"
+    },
+    {
+      "lat": 55.42243,
+      "lon": 13.21604,
+      "namn": "Högbo, Annarp, Trelleborgs kommun, Skåne län, 231 95, Sverige"
+    },
+    {
+      "lat": 60.43162,
+      "lon": 17.20153,
+      "namn": "Högbo, Lågbo, Lövåsen, Gävle kommun, Gävleborgs län, 815 76, Sverige"
+    },
+    {
+      "lat": 60.91336,
+      "lon": 17.02094,
+      "namn": "Högbo, Hagsta, Gävle kommun, Gävleborgs län, 817 92, Sverige"
     }
   ],
   "Idre Fjäll": [
@@ -1038,6 +1102,13 @@
     }
   ],
   "Kygelvallen (Edsbyn)": [],
+  "Källbotten": [
+    {
+      "lat": 60.20712,
+      "lon": 15.21125,
+      "namn": "Källbotten, Persbo, Ludvika kommun, Dalarnas län, 771 36, Sverige"
+    }
+  ],
   "Landsbro": [
     {
       "lat": 57.36962,
@@ -1739,6 +1810,7 @@
       "namn": "SkiDome, 2, Krutvägen, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 28, Sverige"
     }
   ],
+  "Skidstadion Röjsmon, Järpen": [],
   "Skidstadion Stugun": [],
   "Skidstadion Venjan": [],
   "Skidstadion, Backe": [],
