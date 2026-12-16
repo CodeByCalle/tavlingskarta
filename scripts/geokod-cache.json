@@ -939,6 +939,24 @@
       "namn": "Högbo, Hagsta, Gävle kommun, Gävleborgs län, 817 92, Sverige"
     }
   ],
+  "IKHP stugan": [],
+  "IKHP": [
+    {
+      "lat": 57.80825,
+      "lon": 14.28183,
+      "namn": "IKHP, IKHP Red Track, Lunden, Norr, Huskvarna, Jönköpings kommun, Jönköpings län, 561 36, Sverige"
+    },
+    {
+      "lat": 57.80199,
+      "lon": 14.28393,
+      "namn": "IKHP Red Track, Lunden, Egna Hem, Huskvarna, Jönköpings kommun, Jönköpings län, 561 36, Sverige"
+    },
+    {
+      "lat": 57.80698,
+      "lon": 14.28064,
+      "namn": "IKHP Red Track, Lunden, Norr, Huskvarna, Jönköpings kommun, Jönköpings län, 561 36, Sverige"
+    }
+  ],
   "Idre Fjäll": [
     {
       "lat": 61.88961,
@@ -2488,6 +2506,58 @@
   "Vårby skidstadion, Domsjö Örnsköldsvik": [],
   "bestämt": [],
   "konstsnöspår": [],
+  "stugan": [
+    {
+      "lat": 59.87364,
+      "lon": 18.03182,
+      "namn": "Stugan, Trångdal, Almunge, Uppsala kommun, Uppsala län, 740 10, Sverige"
+    },
+    {
+      "lat": 66.19334,
+      "lon": 21.50076,
+      "namn": "Stugan, Brändberget, Bodens kommun, Norrbottens län, Sverige"
+    },
+    {
+      "lat": 58.40783,
+      "lon": 12.04325,
+      "namn": "Stugan, Torp, Lane, Uddevalla kommun, Västra Götalands län, 451 93, Sverige"
+    },
+    {
+      "lat": 57.49326,
+      "lon": 13.14611,
+      "namn": "Stugan, Svenljunga, Svenljunga kommun, Västra Götalands län, 512 93, Sverige"
+    },
+    {
+      "lat": 58.85851,
+      "lon": 11.92439,
+      "namn": "Stugan, Bön, Dals-Eds kommun, Västra Götalands län, 668 32, Sverige"
+    },
+    {
+      "lat": 57.95855,
+      "lon": 12.93704,
+      "namn": "Stugan, Sjötorp, Ornunga distrikt, Vårgårda kommun, Västra Götalands län, Sverige"
+    },
+    {
+      "lat": 59.63534,
+      "lon": 17.37258,
+      "namn": "Stugan, Strömsäng, Enköpings kommun, Uppsala län, 749 50, Sverige"
+    },
+    {
+      "lat": 60.12676,
+      "lon": 13.4483,
+      "namn": "Stugan, Kärren, Hagfors kommun, Värmlands län, 683 61, Sverige"
+    },
+    {
+      "lat": 59.83472,
+      "lon": 12.95717,
+      "namn": "Stugan, Ängarna, Sunne kommun, Värmlands län, Sverige"
+    },
+    {
+      "lat": 59.79353,
+      "lon": 13.40685,
+      "namn": "Stugan, Munkfors kommun, Värmlands län, 684 93, Sverige"
+    }
+  ],
   "Älvdalens skidstadion": [
     {
       "lat": 61.22886,

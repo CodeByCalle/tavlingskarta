@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-15T22:20:33.637Z",
+ "hamtad": "2026-12-16T13:48:25.610Z",
  "tavlingar": [
   {
    "id": 48276,
@@ -14,21 +14,6 @@
    "status": "Anmälan öppen",
    "lat": 58.16667,
    "lon": 15,
-   "ungefarlig": false
-  },
-  {
-   "id": 48163,
-   "namn": "Daniel Karlssons Minne",
-   "start": "2026-12-09",
-   "slut": "2026-12-09",
-   "plats": null,
-   "distrikt": "Jämtland-Härjedalen",
-   "arrangor": "Östersunds SK",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Genomfört",
-   "lat": 63.19121,
-   "lon": 14.66022,
    "ungefarlig": false
   },
   {
@@ -131,7 +116,7 @@
    "arrangor": "Sävedalens AIK",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 57.70282,
    "lon": 12.45119,
    "ungefarlig": false
@@ -191,7 +176,7 @@
    "arrangor": "Östersunds SK",
    "niva": "FIS",
    "typ": "FIS Junior/Senior Cup",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 63.19121,
    "lon": 14.66022,
    "ungefarlig": false
@@ -2132,6 +2117,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48430,
+   "namn": "IK Vista Ungdomstävling 2027",
+   "start": "2027-02-11",
+   "slut": "2027-02-11",
+   "plats": "IKHP stugan",
+   "distrikt": "Småland",
+   "arrangor": "IK Vista",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 57.80825,
+   "lon": 14.28183,
+   "ungefarlig": false
+  },
+  {
    "id": 47917,
    "namn": "USM 2027",
    "start": "2027-02-12",
@@ -2909,6 +2909,21 @@
    "status": "Godkänt",
    "lat": 67.1756,
    "lon": 20.661,
+   "ungefarlig": false
+  },
+  {
+   "id": 47787,
+   "namn": "Linnevasan",
+   "start": "2027-03-06",
+   "slut": "2027-03-06",
+   "plats": "Hestrastugan",
+   "distrikt": "Västergötland",
+   "arrangor": "Hestra IF",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 57.74938,
+   "lon": 12.8876,
    "ungefarlig": false
   },
   {
