@@ -1896,6 +1896,58 @@
       "namn": "Sollefteå, Sollefteå distrikt, Sollefteå kommun, Västernorrlands län, 881 30, Sverige"
     }
   ],
+  "Sportcenter": [
+    {
+      "lat": 58.16442,
+      "lon": 13.57204,
+      "namn": "Angöring Ålleberg Sportcenter, Falköpings distrikt, Falköping, Falköpings kommun, Västra Götalands län, 521 45, Sverige"
+    },
+    {
+      "lat": 57.75435,
+      "lon": 12.0122,
+      "namn": "Alelyckans Sportcenter, Gamlestadsvägen, Alelyckans industriområde, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 25, Sverige"
+    },
+    {
+      "lat": 55.57036,
+      "lon": 12.97041,
+      "namn": "Hyllie Sportcenter, Bollspelsvägen, Hyllie, Hyllievång, Väster, Malmö, Malmö kommun, Skåne län, 216 21, Sverige"
+    },
+    {
+      "lat": 59.14034,
+      "lon": 15.12722,
+      "namn": "Sörby sportcenter, 7, Radiogatan, Sörby, Kumla, Kumla kommun, Örebro län, 692 71, Sverige"
+    },
+    {
+      "lat": 57.70461,
+      "lon": 14.12269,
+      "namn": "Norrahammar sportcenter, Vallgatan, Norrahammar, Jönköpings kommun, Jönköpings län, 562 31, Sverige"
+    },
+    {
+      "lat": 59.39815,
+      "lon": 13.49181,
+      "namn": "Solstadens sportcenter, Råtorps Allé, Södra Råtorp, Råtorp, Karlstad, Karlstads kommun, Värmlands län, 653 49, Sverige"
+    },
+    {
+      "lat": 59.388,
+      "lon": 13.48421,
+      "namn": "Tingvalla sportcenter, Stadionvägen, Kasernhöjden, Fanfaren, Karlstad, Karlstads kommun, Värmlands län, 653 39, Sverige"
+    },
+    {
+      "lat": 59.38427,
+      "lon": 13.48327,
+      "namn": "Tingvalla Sportcenter, Hagalundsvägen, Kasernhöjden, Fanfaren, Karlstad, Karlstads kommun, Värmlands län, 653 39, Sverige"
+    },
+    {
+      "lat": 56.6686,
+      "lon": 16.34862,
+      "namn": "Kalmar Sportcenter, Smålandsgatan, Malmen, Kalmar, Kalmar kommun, Kalmar län, 392 42, Sverige"
+    },
+    {
+      "lat": 62.6399,
+      "lon": 12.41779,
+      "namn": "Bruksvallarnas sportcenter, Myhrsvängen, Matsbo, Bruksvallarna, Härjedalens kommun, Jämtlands län, 840 97, Sverige"
+    }
+  ],
   "Storlappberget": [
     {
       "lat": 66.3161,
@@ -2270,6 +2322,7 @@
   ],
   "Tjamstanbackarna": [],
   "Tjamstanvallen Malå": [],
+  "Torsby Skidtunnel & Sportcenter": [],
   "Torsby": [
     {
       "lat": 60.5,
@@ -2315,6 +2368,13 @@
       "lat": 63.33189,
       "lon": 14.01336,
       "namn": "Trångsviken, Strandvägen, Trångsviken, Krokoms kommun, Jämtlands län, 830 47, Sverige"
+    }
+  ],
+  "Trönö IP": [
+    {
+      "lat": 61.40105,
+      "lon": 16.84173,
+      "namn": "Trönö IP, X 654, Hamre, Trönö distrikt, Trönö, Söderhamns kommun, Gävleborgs län, Sverige"
     }
   ],
   "Täfteborg": [

@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-16T13:48:25.610Z",
+ "hamtad": "2026-12-17T08:59:47.531Z",
  "tavlingar": [
   {
    "id": 48276,
@@ -56,7 +56,7 @@
    "arrangor": "Älvdalens IF SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Anmälan stängd",
+   "status": "Genomfört",
    "lat": 61.22886,
    "lon": 14.05309,
    "ungefarlig": false
@@ -161,7 +161,7 @@
    "arrangor": "Källbottens IK",
    "niva": "Klubb",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Godkänt",
    "lat": 60.20712,
    "lon": 15.21125,
    "ungefarlig": false
@@ -206,7 +206,7 @@
    "arrangor": "Tierps IF",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 60.3528,
    "lon": 17.50654,
    "ungefarlig": false
@@ -1352,6 +1352,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48327,
+   "namn": "Allianstävling SK Bore Torsby",
+   "start": "2027-01-24",
+   "slut": "2027-01-24",
+   "plats": "Torsby Skidtunnel & Sportcenter",
+   "distrikt": "Värmland",
+   "arrangor": "Skidklubben Bore Torsby",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 59.39815,
+   "lon": 13.49181,
+   "ungefarlig": false
+  },
+  {
    "id": 48344,
    "namn": "ValboRacet",
    "start": "2027-01-24",
@@ -1361,7 +1376,7 @@
    "arrangor": "Valbo AIF",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 60.65184,
    "lon": 17.03781,
    "ungefarlig": false
@@ -1466,7 +1481,7 @@
    "arrangor": "Ulricehamns IF",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Godkänt",
    "lat": 57.78578,
    "lon": 13.43651,
    "ungefarlig": false
@@ -2129,6 +2144,21 @@
    "status": "Godkänt",
    "lat": 57.80825,
    "lon": 14.28183,
+   "ungefarlig": false
+  },
+  {
+   "id": 48442,
+   "namn": "Länsförsäkringar cup, deltävling 4",
+   "start": "2027-02-11",
+   "slut": "2027-02-11",
+   "plats": "Trönö IP",
+   "distrikt": "Hälsingland",
+   "arrangor": "Trönö IK",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 61.40105,
+   "lon": 16.84173,
    "ungefarlig": false
   },
   {
@@ -3356,7 +3386,7 @@
    "arrangor": "Orsa SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 61.21092,
    "lon": 14.5324,
    "ungefarlig": false
@@ -3401,7 +3431,7 @@
    "arrangor": "Orsa SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 61.21092,
    "lon": 14.5324,
    "ungefarlig": false
