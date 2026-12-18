@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-17T08:59:47.531Z",
+ "hamtad": "2026-12-18T08:57:51.942Z",
  "tavlingar": [
   {
    "id": 48276,
@@ -26,7 +26,7 @@
    "arrangor": "Medelpads Skidförbund",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Anmälan stängd",
+   "status": "Genomfört",
    "lat": 62.36762,
    "lon": 17.31613,
    "ungefarlig": false
@@ -131,7 +131,7 @@
    "arrangor": "Falu IK Skidklubb",
    "niva": "Klubb",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Genomfört",
    "lat": 60.61833,
    "lon": 15.65434,
    "ungefarlig": false
@@ -146,7 +146,7 @@
    "arrangor": "Vännäs SK",
    "niva": "Klubb",
    "typ": "Motionsarrangemang",
-   "status": "Anmälan öppen",
+   "status": "Godkänt",
    "lat": 63.95,
    "lon": 19.66667,
    "ungefarlig": false
@@ -176,7 +176,7 @@
    "arrangor": "Östersunds SK",
    "niva": "FIS",
    "typ": "FIS Junior/Senior Cup",
-   "status": "Anmälan stängd",
+   "status": "Godkänt",
    "lat": 63.19121,
    "lon": 14.66022,
    "ungefarlig": false
@@ -1022,6 +1022,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48454,
+   "namn": "Länsförsäkringar Cup deltävling 2",
+   "start": "2027-01-21",
+   "slut": "2027-01-21",
+   "plats": "Rengsjö IP",
+   "distrikt": "Hälsingland",
+   "arrangor": "Rengsjö SK",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 61.36277,
+   "lon": 16.61433,
+   "ungefarlig": false
+  },
+  {
    "id": 47855,
    "namn": "Hestra Ladys Ski Event",
    "start": "2027-01-22",
@@ -1442,6 +1457,21 @@
    "ungefarlig": false
   },
   {
+   "id": 47851,
+   "namn": "Smart Energy och Bauhaus Cup",
+   "start": "2027-01-29",
+   "slut": "2027-01-31",
+   "plats": "Lassalyckan Ulricehamn",
+   "distrikt": "Västergötland",
+   "arrangor": "Ulricehamns IF",
+   "niva": "FIS",
+   "typ": "FIS Junior/Senior Cup",
+   "status": "Anmälan öppen",
+   "lat": 57.78578,
+   "lon": 13.43651,
+   "ungefarlig": false
+  },
+  {
    "id": 47753,
    "namn": "Billingens Långlopp 2027",
    "start": "2027-01-29",
@@ -1457,18 +1487,18 @@
    "ungefarlig": false
   },
   {
-   "id": 47851,
-   "namn": "Smart Energy och Bauhaus Cup",
+   "id": 48277,
+   "namn": "DM-stafett Uppland D/H35-",
    "start": "2027-01-29",
-   "slut": "2027-01-31",
-   "plats": "Lassalyckan Ulricehamn",
-   "distrikt": "Västergötland",
-   "arrangor": "Ulricehamns IF",
-   "niva": "FIS",
-   "typ": "FIS Junior/Senior Cup",
+   "slut": "2027-01-29",
+   "plats": "Lundåsvallen Häverödal",
+   "distrikt": "Uppland",
+   "arrangor": "Häverödals SK",
+   "niva": "Distrikt",
+   "typ": "Distriktsmästerskap",
    "status": "Anmälan öppen",
-   "lat": 57.78578,
-   "lon": 13.43651,
+   "lat": 60.02335,
+   "lon": 18.60107,
    "ungefarlig": false
   },
   {
@@ -2036,7 +2066,7 @@
    "arrangor": "IK Jarl Rättvik",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 60.89732,
    "lon": 15.12586,
    "ungefarlig": false
@@ -2177,21 +2207,6 @@
    "ungefarlig": false
   },
   {
-   "id": 47772,
-   "namn": "Matojärviloppet",
-   "start": "2027-02-13",
-   "slut": "2027-02-13",
-   "plats": "Matojärvi IP Kiruna",
-   "distrikt": "Norrbotten",
-   "arrangor": "IFK Kiruna",
-   "niva": "Nordisk",
-   "typ": "Nordisk tävling",
-   "status": "Godkänt",
-   "lat": 67.85954,
-   "lon": 20.23284,
-   "ungefarlig": false
-  },
-  {
    "id": 47726,
    "namn": "Kristinaloppet",
    "start": "2027-02-13",
@@ -2219,6 +2234,21 @@
    "status": "Godkänt",
    "lat": 64.86718,
    "lon": 20.38358,
+   "ungefarlig": false
+  },
+  {
+   "id": 47772,
+   "namn": "Matojärviloppet",
+   "start": "2027-02-13",
+   "slut": "2027-02-13",
+   "plats": "Matojärvi IP Kiruna",
+   "distrikt": "Norrbotten",
+   "arrangor": "IFK Kiruna",
+   "niva": "Nordisk",
+   "typ": "Nordisk tävling",
+   "status": "Godkänt",
+   "lat": 67.85954,
+   "lon": 20.23284,
    "ungefarlig": false
   },
   {
@@ -2327,6 +2357,21 @@
    "ungefarlig": false
   },
   {
+   "id": 47763,
+   "namn": "Överkalixspelen",
+   "start": "2027-02-14",
+   "slut": "2027-02-14",
+   "plats": "Storlappberget",
+   "distrikt": "Norrbotten",
+   "arrangor": "Överkalix IF",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 66.3161,
+   "lon": 22.78082,
+   "ungefarlig": false
+  },
+  {
    "id": 47729,
    "namn": "Engelbrektsloppet 60",
    "start": "2027-02-14",
@@ -2384,6 +2429,36 @@
    "status": "Godkänt",
    "lat": 61.36852,
    "lon": 16.31356,
+   "ungefarlig": false
+  },
+  {
+   "id": 48441,
+   "namn": "Trönöskidan",
+   "start": "2027-02-14",
+   "slut": "2027-02-14",
+   "plats": "Trönö IP",
+   "distrikt": "Hälsingland",
+   "arrangor": "Trönö IK",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 61.40105,
+   "lon": 16.84173,
+   "ungefarlig": false
+  },
+  {
+   "id": 48453,
+   "namn": "Hälsinglands Sparbank Cup deltävling 2",
+   "start": "2027-02-16",
+   "slut": "2027-02-16",
+   "plats": "Skidstadion Hudiksvall",
+   "distrikt": "Hälsingland",
+   "arrangor": "Hudiksvalls IF",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 61.7275,
+   "lon": 17.15261,
    "ungefarlig": false
   },
   {
@@ -2807,21 +2882,6 @@
    "ungefarlig": false
   },
   {
-   "id": 47763,
-   "namn": "Överkalixspelen",
-   "start": "2027-02-27",
-   "slut": "2027-02-27",
-   "plats": "Storlappberget",
-   "distrikt": "Norrbotten",
-   "arrangor": "Överkalix IF",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 66.3161,
-   "lon": 22.78082,
-   "ungefarlig": false
-  },
-  {
    "id": 47899,
    "namn": "NUS längdskidor",
    "start": "2027-02-27",
@@ -2864,21 +2924,6 @@
    "status": "Godkänt",
    "lat": 64.20668,
    "lon": 19.71721,
-   "ungefarlig": false
-  },
-  {
-   "id": 47739,
-   "namn": "Norsjöloppet",
-   "start": "2027-02-28",
-   "slut": "2027-02-28",
-   "plats": "Norsjö Skidstadion",
-   "distrikt": "Västerbotten",
-   "arrangor": "Föreningen Norsjö Skidor",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 64.91566,
-   "lon": 19.50076,
    "ungefarlig": false
   },
   {

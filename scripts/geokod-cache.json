@@ -1597,6 +1597,13 @@
     }
   ],
   "Remsle Arena, Sollefteå": [],
+  "Rengsjö IP": [
+    {
+      "lat": 61.36277,
+      "lon": 16.61433,
+      "namn": "Rengsjö, Bollnäs kommun, Gävleborgs län, Sverige"
+    }
+  ],
   "Riksskidstadion Lugnet, Falun": [
     {
       "lat": 60.62027,
@@ -1826,6 +1833,18 @@
       "lat": 57.73822,
       "lon": 12.03391,
       "namn": "SkiDome, 2, Krutvägen, Kviberg, Gamlestaden, Nordost, Göteborg, Göteborgs Stad, Västra Götalands län, 415 28, Sverige"
+    }
+  ],
+  "Skidstadion Hudiksvall": [
+    {
+      "lat": 61.7275,
+      "lon": 17.15261,
+      "namn": "Skidstadion, Pumpstationsvägen, Björkberg, Kålhagen, Hudiksvall, Hudiksvalls kommun, Gävleborgs län, 824 50, Sverige"
+    },
+    {
+      "lat": 61.72051,
+      "lon": 16.97998,
+      "namn": "Forsa skidstadion, Sörforsa, Hudiksvalls kommun, Gävleborgs län, 824 60, Sverige"
     }
   ],
   "Skidstadion Röjsmon, Järpen": [],
