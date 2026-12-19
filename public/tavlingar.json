@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-18T08:57:51.942Z",
+ "hamtad": "2026-12-19T08:45:29.597Z",
  "tavlingar": [
   {
    "id": 48276,
@@ -14,36 +14,6 @@
    "status": "Anmälan öppen",
    "lat": 58.16667,
    "lon": 15,
-   "ungefarlig": false
-  },
-  {
-   "id": 47904,
-   "namn": "Kallastafetten",
-   "start": "2026-12-12",
-   "slut": "2026-12-12",
-   "plats": "Södraberget, Sundsvall",
-   "distrikt": null,
-   "arrangor": "Medelpads Skidförbund",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Genomfört",
-   "lat": 62.36762,
-   "lon": 17.31613,
-   "ungefarlig": false
-  },
-  {
-   "id": 47816,
-   "namn": "Skelleftespelen",
-   "start": "2026-12-12",
-   "slut": "2026-12-12",
-   "plats": "Impilo Skidstadion",
-   "distrikt": "Västerbotten",
-   "arrangor": "Skellefteå SK",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Genomfört",
-   "lat": 64.75202,
-   "lon": 20.95934,
    "ungefarlig": false
   },
   {
@@ -227,6 +197,36 @@
    "ungefarlig": false
   },
   {
+   "id": 48460,
+   "namn": "Test södraberget",
+   "start": "2026-12-19",
+   "slut": "2026-12-20",
+   "plats": "Södra Bergets friluftscenter",
+   "distrikt": "Norrbotten",
+   "arrangor": "Strömnäs GIF Skidklubb",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 65.3216,
+   "lon": 21.47636,
+   "ungefarlig": false
+  },
+  {
+   "id": 48457,
+   "namn": "Julsprinten",
+   "start": "2026-12-24",
+   "slut": "2026-12-24",
+   "plats": "Lindbäckstadion",
+   "distrikt": "Norrbotten",
+   "arrangor": "Strömnäs GIF Skidklubb",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 66.6386,
+   "lon": 19.71721,
+   "ungefarlig": false
+  },
+  {
    "id": 48265,
    "namn": "DM-Stafett D/H17-",
    "start": "2026-12-26",
@@ -377,6 +377,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48459,
+   "namn": "Test123",
+   "start": "2026-12-31",
+   "slut": "2026-12-31",
+   "plats": "Huli",
+   "distrikt": "Medelpad",
+   "arrangor": "Selånger SOK",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 62.41943,
+   "lon": 17.26061,
+   "ungefarlig": false
+  },
+  {
    "id": 47802,
    "namn": "MORAPINGLAN klassiskt",
    "start": "2027-01-02",
@@ -419,21 +434,6 @@
    "status": "Anmälan öppen",
    "lat": 61.00679,
    "lon": 14.50015,
-   "ungefarlig": false
-  },
-  {
-   "id": 48127,
-   "namn": "Hallbyloppet",
-   "start": "2027-01-03",
-   "slut": "2027-01-03",
-   "plats": "Hallbystugan",
-   "distrikt": "Småland",
-   "arrangor": "IF Hallby SOK",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 57.78604,
-   "lon": 14.08528,
    "ungefarlig": false
   },
   {
@@ -1217,21 +1217,6 @@
    "ungefarlig": false
   },
   {
-   "id": 47932,
-   "namn": "OnePartnerGroup Ski Marathon Östersund",
-   "start": "2027-01-24",
-   "slut": "2027-01-24",
-   "plats": "Östersunds skidstadion",
-   "distrikt": "Jämtland-Härjedalen",
-   "arrangor": "Östersunds SK",
-   "niva": "Nationell",
-   "typ": "Motionsarrangemang",
-   "status": "Godkänt",
-   "lat": 63.19121,
-   "lon": 14.66022,
-   "ungefarlig": false
-  },
-  {
    "id": 47903,
    "namn": "Åstöloppet",
    "start": "2027-01-24",
@@ -1244,6 +1229,21 @@
    "status": "Anmälan öppen",
    "lat": 62.50849,
    "lon": 17.5098,
+   "ungefarlig": false
+  },
+  {
+   "id": 47932,
+   "namn": "OnePartnerGroup Ski Marathon Östersund",
+   "start": "2027-01-24",
+   "slut": "2027-01-24",
+   "plats": "Östersunds skidstadion",
+   "distrikt": "Jämtland-Härjedalen",
+   "arrangor": "Östersunds SK",
+   "niva": "Nationell",
+   "typ": "Motionsarrangemang",
+   "status": "Godkänt",
+   "lat": 63.19121,
+   "lon": 14.66022,
    "ungefarlig": false
   },
   {
@@ -1457,21 +1457,6 @@
    "ungefarlig": false
   },
   {
-   "id": 47851,
-   "namn": "Smart Energy och Bauhaus Cup",
-   "start": "2027-01-29",
-   "slut": "2027-01-31",
-   "plats": "Lassalyckan Ulricehamn",
-   "distrikt": "Västergötland",
-   "arrangor": "Ulricehamns IF",
-   "niva": "FIS",
-   "typ": "FIS Junior/Senior Cup",
-   "status": "Anmälan öppen",
-   "lat": 57.78578,
-   "lon": 13.43651,
-   "ungefarlig": false
-  },
-  {
    "id": 47753,
    "namn": "Billingens Långlopp 2027",
    "start": "2027-01-29",
@@ -1487,18 +1472,18 @@
    "ungefarlig": false
   },
   {
-   "id": 48277,
-   "namn": "DM-stafett Uppland D/H35-",
+   "id": 47851,
+   "namn": "Smart Energy och Bauhaus Cup",
    "start": "2027-01-29",
-   "slut": "2027-01-29",
-   "plats": "Lundåsvallen Häverödal",
-   "distrikt": "Uppland",
-   "arrangor": "Häverödals SK",
-   "niva": "Distrikt",
-   "typ": "Distriktsmästerskap",
+   "slut": "2027-01-31",
+   "plats": "Lassalyckan Ulricehamn",
+   "distrikt": "Västergötland",
+   "arrangor": "Ulricehamns IF",
+   "niva": "FIS",
+   "typ": "FIS Junior/Senior Cup",
    "status": "Anmälan öppen",
-   "lat": 60.02335,
-   "lon": 18.60107,
+   "lat": 57.78578,
+   "lon": 13.43651,
    "ungefarlig": false
   },
   {
@@ -1712,6 +1697,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48452,
+   "namn": "Hudikrännet 2027",
+   "start": "2027-01-31",
+   "slut": "2027-01-31",
+   "plats": "Hudiksvall",
+   "distrikt": "Hälsingland",
+   "arrangor": "Hudiksvalls IF",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 61.7275,
+   "lon": 17.15261,
+   "ungefarlig": false
+  },
+  {
    "id": 48272,
    "namn": "Distriktstävling 2",
    "start": "2027-02-02",
@@ -1904,21 +1904,6 @@
    "status": "Anmälan öppen",
    "lat": 62.44517,
    "lon": 13.86282,
-   "ungefarlig": false
-  },
-  {
-   "id": 48228,
-   "namn": "104 Åmotforsloppet",
-   "start": "2027-02-06",
-   "slut": "2027-02-06",
-   "plats": "Sköttvika Skidstadion",
-   "distrikt": "Värmland",
-   "arrangor": "Åmotfors IF",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 59.76885,
-   "lon": 12.36687,
    "ungefarlig": false
   },
   {

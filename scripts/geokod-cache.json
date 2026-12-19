@@ -148,6 +148,58 @@
       "namn": "Bergeforsens IP, Viktjärnsgatan, Forsmon, Bergeforsen, Timrå distrikt, Timrå kommun, Västernorrlands län, 861 38, Sverige"
     }
   ],
+  "Bergets": [
+    {
+      "lat": 58.52181,
+      "lon": 13.35118,
+      "namn": "Lasse i bergets grotta, O 2717, Husaby, Husaby distrikt, Götene kommun, Västra Götalands län, 531 73, Sverige"
+    },
+    {
+      "lat": 62.35403,
+      "lon": 17.31738,
+      "namn": "Södra bergets friluftsområde, Sundsvalls Gustav Adolfs distrikt, Sundsvalls kommun, Västernorrlands län, Sverige"
+    },
+    {
+      "lat": 65.3216,
+      "lon": 21.47636,
+      "namn": "Bergets Park, Piteå, Piteå kommun, Norrbottens län, Sverige"
+    },
+    {
+      "lat": 57.7735,
+      "lon": 11.88373,
+      "namn": "Nya Bergets Väg, Säve, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 423 73, Sverige"
+    },
+    {
+      "lat": 57.77756,
+      "lon": 11.88431,
+      "namn": "Gamla Bergets Väg, Säve, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 423 73, Sverige"
+    },
+    {
+      "lat": 57.7714,
+      "lon": 11.87995,
+      "namn": "Nya Bergets Väg, Säve, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 423 59, Sverige"
+    },
+    {
+      "lat": 57.77409,
+      "lon": 11.88036,
+      "namn": "Nya Bergets Väg, Säve, Hisingen, Göteborg, Göteborgs Stad, Västra Götalands län, 423 59, Sverige"
+    },
+    {
+      "lat": 60.60016,
+      "lon": 15.61717,
+      "namn": "Bergets Matsal, Gruvplatsen, Falun, Falu kommun, Dalarnas län, 791 73, Sverige"
+    },
+    {
+      "lat": 65.58557,
+      "lon": 22.20036,
+      "namn": "Bergets förskola, Kungsgatan, Kv. Thule, Södra hamn, Luleå, Luleå kommun, Norrbottens län, 972 31, Sverige"
+    },
+    {
+      "lat": 65.59934,
+      "lon": 22.19353,
+      "namn": "Stora bergets lekpark, Lingonstigen, Kallkällan, Klintbacken, Luleå, Luleå kommun, Norrbottens län, 973 33, Sverige"
+    }
+  ],
   "Billingen Skövde": [
     {
       "lat": 58.44335,
@@ -803,6 +855,65 @@
     }
   ],
   "Hovängen": [],
+  "Hudiksvall": [
+    {
+      "lat": 61.72816,
+      "lon": 17.10558,
+      "namn": "Hudiksvall, Hudiksvalls kommun, Gävleborgs län, 824 23, Sverige"
+    },
+    {
+      "lat": 61.66667,
+      "lon": 17.16667,
+      "namn": "Hudiksvalls kommun, Gävleborgs län, Sverige"
+    }
+  ],
+  "Huli": [
+    {
+      "lat": 62.42799,
+      "lon": 17.25162,
+      "namn": "Huli, glesbygd Bergsåker, Selångers distrikt, Sundsvalls kommun, Västernorrlands län, 857 51, Sverige"
+    },
+    {
+      "lat": 62.42462,
+      "lon": 17.26328,
+      "namn": "Huli, glesbygd Bergsåker, Selångers distrikt, Sundsvalls kommun, Västernorrlands län, 857 35, Sverige"
+    },
+    {
+      "lat": 62.42135,
+      "lon": 17.24549,
+      "namn": "Huli, Solbacken, Äkrom, glesbygd Bergsåker, Selångers distrikt, Sundsvalls kommun, Västernorrlands län, 857 51, Sverige"
+    },
+    {
+      "lat": 62.42392,
+      "lon": 17.25468,
+      "namn": "Huli, Solbacken, Huli, glesbygd Bergsåker, Selångers distrikt, Sundsvalls kommun, Västernorrlands län, 857 34, Sverige"
+    },
+    {
+      "lat": 62.41927,
+      "lon": 17.2415,
+      "namn": "Huli, Solbacken, Äkrom, glesbygd Bergsåker, Selångers distrikt, Sundsvalls kommun, Västernorrlands län, 857 51, Sverige"
+    },
+    {
+      "lat": 62.42773,
+      "lon": 17.24838,
+      "namn": "Huli, Solbacken, Huli, glesbygd Bergsåker, Selångers distrikt, Sundsvalls kommun, Västernorrlands län, 857 51, Sverige"
+    },
+    {
+      "lat": 62.42952,
+      "lon": 17.24439,
+      "namn": "Huli, Solbacken, Hulitjärn, glesbygd Bergsåker, Selångers distrikt, Sundsvalls kommun, Västernorrlands län, 857 51, Sverige"
+    },
+    {
+      "lat": 62.43117,
+      "lon": 17.25502,
+      "namn": "Huli, Solbacken, Huli, glesbygd Bergsåker, Selångers distrikt, Sundsvalls kommun, Västernorrlands län, 857 35, Sverige"
+    },
+    {
+      "lat": 62.43093,
+      "lon": 17.24012,
+      "namn": "Huli, Solbacken, Hulitjärn, glesbygd Bergsåker, Selångers distrikt, Sundsvalls kommun, Västernorrlands län, 857 51, Sverige"
+    }
+  ],
   "Hurtigtorpet": [
     {
       "lat": 59.78563,
@@ -1184,6 +1295,7 @@
       "namn": "Lindbäcksstadion, Arvidsjaurvägen, Risnäset, Svensbyn, Piteå kommun, Norrbottens län, 946 31, Sverige"
     }
   ],
+  "Lindbäckstadion": [],
   "Lofsdalen": [
     {
       "lat": 62.11374,
@@ -1991,6 +2103,58 @@
       "namn": "Storuman, Västerbottens län, 923 99, Sverige"
     }
   ],
+  "Strömnäs": [
+    {
+      "lat": 63.58944,
+      "lon": 16.55945,
+      "namn": "Strömnäs, Ramsele distrikt, Sollefteå kommun, Västernorrlands län, Sverige"
+    },
+    {
+      "lat": 66.6386,
+      "lon": 19.71721,
+      "namn": "Strömnäs, Jokkmokks kommun, Norrbottens län, 962 33, Sverige"
+    },
+    {
+      "lat": 65.88422,
+      "lon": 18.9461,
+      "namn": "Strömnäs, Arvidsjaurs kommun, Norrbottens län, Sverige"
+    },
+    {
+      "lat": 65.46089,
+      "lon": 20.54834,
+      "namn": "Strömnäs, Piteå kommun, Norrbottens län, Sverige"
+    },
+    {
+      "lat": 64.78911,
+      "lon": 16.09947,
+      "namn": "Strömnäs, Vilhelmina kommun, Västerbottens län, Sverige"
+    },
+    {
+      "lat": 62.88736,
+      "lon": 17.84959,
+      "namn": "Strömnäs, Lunde, Gudmundrå distrikt, Kramfors kommun, Västernorrlands län, 872 32, Sverige"
+    },
+    {
+      "lat": 65.35799,
+      "lon": 18.5757,
+      "namn": "Strömnäs, Adak, Malå kommun, Malå sameby, Västerbottens län, 939 92, Sverige"
+    },
+    {
+      "lat": 66.40895,
+      "lon": 20.67601,
+      "namn": "Strömnäs, Jokkmokks kommun, Norrbottens län, Sverige"
+    },
+    {
+      "lat": 64.99357,
+      "lon": 21.15733,
+      "namn": "Strömnäs, Skellefteå kommun, Västerbottens län, 934 52, Sverige"
+    },
+    {
+      "lat": 65.03094,
+      "lon": 17.74699,
+      "namn": "Strömnäs, Storumans kommun, Västerbottens län, 923 42, Sverige"
+    }
+  ],
   "Strömsund": [
     {
       "lat": 64.25,
@@ -2165,6 +2329,7 @@
       "namn": "Södra berget, Sidsjö, Sundsvalls Gustav Adolfs distrikt, Sundsvalls kommun, Västernorrlands län, Sverige"
     }
   ],
+  "Södra Bergets friluftscenter": [],
   "Södra berget": [
     {
       "lat": 59.24052,
@@ -2584,6 +2749,7 @@
   ],
   "Vårby skidstadion, Domsjö Örnsköldsvik": [],
   "bestämt": [],
+  "friluftscenter": [],
   "konstsnöspår": [],
   "stugan": [
     {
