@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-19T08:45:29.597Z",
+ "hamtad": "2026-12-20T08:49:25.843Z",
  "tavlingar": [
   {
    "id": 48276,
@@ -14,36 +14,6 @@
    "status": "Anmälan öppen",
    "lat": 58.16667,
    "lon": 15,
-   "ungefarlig": false
-  },
-  {
-   "id": 47978,
-   "namn": "Björnjakten",
-   "start": "2026-12-12",
-   "slut": "2026-12-13",
-   "plats": "Älvdalens skidstadion",
-   "distrikt": "Dalarna",
-   "arrangor": "Älvdalens IF SK",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Genomfört",
-   "lat": 61.22886,
-   "lon": 14.05309,
-   "ungefarlig": false
-  },
-  {
-   "id": 47961,
-   "namn": "Willes Klassiska",
-   "start": "2026-12-13",
-   "slut": "2026-12-13",
-   "plats": "Södra berget",
-   "distrikt": "Medelpad",
-   "arrangor": "Stockviks SF",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Anmälan stängd",
-   "lat": 62.36762,
-   "lon": 17.31613,
    "ungefarlig": false
   },
   {
@@ -377,21 +347,6 @@
    "ungefarlig": false
   },
   {
-   "id": 48459,
-   "namn": "Test123",
-   "start": "2026-12-31",
-   "slut": "2026-12-31",
-   "plats": "Huli",
-   "distrikt": "Medelpad",
-   "arrangor": "Selånger SOK",
-   "niva": "Klubb",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 62.41943,
-   "lon": 17.26061,
-   "ungefarlig": false
-  },
-  {
    "id": 47802,
    "namn": "MORAPINGLAN klassiskt",
    "start": "2027-01-02",
@@ -482,6 +437,21 @@
    "ungefarlig": false
   },
   {
+   "id": 47966,
+   "namn": "Kovlandsloppet",
+   "start": "2027-01-09",
+   "slut": "2027-01-09",
+   "plats": "Ånäsparken, Kovland",
+   "distrikt": "Medelpad",
+   "arrangor": "Kovlands IF",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 62.47062,
+   "lon": 17.14872,
+   "ungefarlig": false
+  },
+  {
    "id": 47924,
    "namn": "Boden Ski Maraton 2027",
    "start": "2027-01-09",
@@ -539,21 +509,6 @@
    "status": "Anmälan öppen",
    "lat": 57.7403,
    "lon": 13.00069,
-   "ungefarlig": false
-  },
-  {
-   "id": 47966,
-   "namn": "Kovlandsloppet",
-   "start": "2027-01-09",
-   "slut": "2027-01-09",
-   "plats": "Ånäsparken, Kovland",
-   "distrikt": "Medelpad",
-   "arrangor": "Kovlands IF",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 62.47062,
-   "lon": 17.14872,
    "ungefarlig": false
   },
   {
@@ -1217,21 +1172,6 @@
    "ungefarlig": false
   },
   {
-   "id": 47903,
-   "namn": "Åstöloppet",
-   "start": "2027-01-24",
-   "slut": "2027-01-24",
-   "plats": "Söråkers Skidstadion",
-   "distrikt": "Medelpad",
-   "arrangor": "Tynderö IK",
-   "niva": "Nationell",
-   "typ": "Distriktsmästerskap",
-   "status": "Anmälan öppen",
-   "lat": 62.50849,
-   "lon": 17.5098,
-   "ungefarlig": false
-  },
-  {
    "id": 47932,
    "namn": "OnePartnerGroup Ski Marathon Östersund",
    "start": "2027-01-24",
@@ -1244,6 +1184,21 @@
    "status": "Godkänt",
    "lat": 63.19121,
    "lon": 14.66022,
+   "ungefarlig": false
+  },
+  {
+   "id": 47903,
+   "namn": "Åstöloppet",
+   "start": "2027-01-24",
+   "slut": "2027-01-24",
+   "plats": "Söråkers Skidstadion",
+   "distrikt": "Medelpad",
+   "arrangor": "Tynderö IK",
+   "niva": "Nationell",
+   "typ": "Distriktsmästerskap",
+   "status": "Anmälan öppen",
+   "lat": 62.50849,
+   "lon": 17.5098,
    "ungefarlig": false
   },
   {
@@ -1487,18 +1442,18 @@
    "ungefarlig": false
   },
   {
-   "id": 47733,
-   "namn": "World Cup Ulricehamn Youth Weekend",
-   "start": "2027-01-30",
-   "slut": "2027-01-30",
-   "plats": "Lassalyckan Ulricehamn",
-   "distrikt": "Västergötland",
-   "arrangor": "Ulricehamns IF",
+   "id": 48277,
+   "namn": "DM-stafett Uppland D/H35-",
+   "start": "2027-01-29",
+   "slut": "2027-01-29",
+   "plats": "Lundåsvallen Häverödal",
+   "distrikt": "Uppland",
+   "arrangor": "Häverödals SK",
    "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 57.78578,
-   "lon": 13.43651,
+   "typ": "Distriktsmästerskap",
+   "status": "Anmälan öppen",
+   "lat": 60.02335,
+   "lon": 18.60107,
    "ungefarlig": false
   },
   {
@@ -1517,78 +1472,18 @@
    "ungefarlig": false
   },
   {
-   "id": 48131,
-   "namn": "Kilsbergsloppet 2026",
+   "id": 47733,
+   "namn": "World Cup Ulricehamn Youth Weekend",
    "start": "2027-01-30",
    "slut": "2027-01-30",
-   "plats": "Ånnaboda",
-   "distrikt": "Örebro Län",
-   "arrangor": "Garphyttans IF",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 59.33642,
-   "lon": 14.92832,
-   "ungefarlig": false
-  },
-  {
-   "id": 48003,
-   "namn": "Renrajden",
-   "start": "2027-01-30",
-   "slut": "2027-01-30",
-   "plats": "Ormberget",
-   "distrikt": "Norrbotten",
-   "arrangor": "OK Renen",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 65.73179,
-   "lon": 23.72489,
-   "ungefarlig": false
-  },
-  {
-   "id": 47984,
-   "namn": "Timråspelen 2027",
-   "start": "2027-01-30",
-   "slut": "2027-01-30",
-   "plats": "Skönviksbergets friluftscentrum",
-   "distrikt": "Medelpad",
-   "arrangor": "Timrå SOK",
-   "niva": "Nationell",
+   "plats": "Lassalyckan Ulricehamn",
+   "distrikt": "Västergötland",
+   "arrangor": "Ulricehamns IF",
+   "niva": "Distrikt",
    "typ": "Tävling",
    "status": "Godkänt",
-   "lat": 62.49221,
-   "lon": 17.29954,
-   "ungefarlig": false
-  },
-  {
-   "id": 48147,
-   "namn": "DM Klassisk stil",
-   "start": "2027-01-30",
-   "slut": "2027-01-30",
-   "plats": "Arninge GK",
-   "distrikt": "Stockholm",
-   "arrangor": "Täby IS SK",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 59.48115,
-   "lon": 18.12579,
-   "ungefarlig": false
-  },
-  {
-   "id": 48223,
-   "namn": "Graningerundan",
-   "start": "2027-01-30",
-   "slut": "2027-01-30",
-   "plats": "Graninge",
-   "distrikt": "Ångermanland",
-   "arrangor": "Graninge-Alliansen",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 62.99776,
-   "lon": 17.08131,
+   "lat": 57.78578,
+   "lon": 13.43651,
    "ungefarlig": false
   },
   {
@@ -1604,6 +1499,21 @@
    "status": "Godkänt",
    "lat": 62.34677,
    "lon": 17.01998,
+   "ungefarlig": false
+  },
+  {
+   "id": 48148,
+   "namn": "DM Fri stil",
+   "start": "2027-01-31",
+   "slut": "2027-01-31",
+   "plats": "Arninge GK",
+   "distrikt": "Stockholm",
+   "arrangor": "Täby IS SK",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 59.48115,
+   "lon": 18.12579,
    "ungefarlig": false
   },
   {
@@ -1646,24 +1556,9 @@
    "arrangor": "Västerbottens Skidveteraner",
    "niva": "Nordisk",
    "typ": "Nordisk tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 63.82566,
    "lon": 20.26307,
-   "ungefarlig": false
-  },
-  {
-   "id": 48148,
-   "namn": "DM Fri stil",
-   "start": "2027-01-31",
-   "slut": "2027-01-31",
-   "plats": "Arninge GK",
-   "distrikt": "Stockholm",
-   "arrangor": "Täby IS SK",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 59.48115,
-   "lon": 18.12579,
    "ungefarlig": false
   },
   {
@@ -1952,6 +1847,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48140,
+   "namn": "Sparbanksskidan",
+   "start": "2027-02-07",
+   "slut": "2027-02-07",
+   "plats": "Jarlstugan Rättvik",
+   "distrikt": "Dalarna",
+   "arrangor": "IK Jarl Rättvik",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 60.89732,
+   "lon": 15.12586,
+   "ungefarlig": false
+  },
+  {
    "id": 48132,
    "namn": "Medelpad Classic Ski",
    "start": "2027-02-07",
@@ -2039,21 +1949,6 @@
    "status": "Godkänt",
    "lat": 63.29573,
    "lon": 18.73489,
-   "ungefarlig": false
-  },
-  {
-   "id": 48140,
-   "namn": "Sparbanksskidan",
-   "start": "2027-02-07",
-   "slut": "2027-02-07",
-   "plats": "Jarlstugan Rättvik",
-   "distrikt": "Dalarna",
-   "arrangor": "IK Jarl Rättvik",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 60.89732,
-   "lon": 15.12586,
    "ungefarlig": false
   },
   {
@@ -2507,51 +2402,6 @@
    "ungefarlig": false
   },
   {
-   "id": 48066,
-   "namn": "Sankt Olofsrännet",
-   "start": "2027-02-20",
-   "slut": "2027-02-21",
-   "plats": "Sundsvall Hulistugan",
-   "distrikt": "Medelpad",
-   "arrangor": "Selånger SOK",
-   "niva": "Nationell",
-   "typ": "Distriktsmästerskap",
-   "status": "Anmälan öppen",
-   "lat": 62.41943,
-   "lon": 17.26061,
-   "ungefarlig": false
-  },
-  {
-   "id": 48000,
-   "namn": "Salomonruschen och Vårbystafetten",
-   "start": "2027-02-20",
-   "slut": "2027-02-20",
-   "plats": "Vårby skidstadion, Domsjö Örnsköldsvik",
-   "distrikt": "Ångermanland",
-   "arrangor": "Vårby IK",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 63.25581,
-   "lon": 18.71476,
-   "ungefarlig": false
-  },
-  {
-   "id": 47997,
-   "namn": "Haldo Hanssons Minne",
-   "start": "2027-02-20",
-   "slut": "2027-02-20",
-   "plats": "Trångsviken",
-   "distrikt": "Jämtland-Härjedalen",
-   "arrangor": "Alsens IF",
-   "niva": "Nationell",
-   "typ": "Motionsarrangemang",
-   "status": "Anmälan öppen",
-   "lat": 63.3329,
-   "lon": 14.01613,
-   "ungefarlig": false
-  },
-  {
    "id": 47878,
    "namn": "Vemdalen Winter Classic",
    "start": "2027-02-20",
@@ -2594,6 +2444,51 @@
    "status": "Godkänt",
    "lat": 65.31577,
    "lon": 21.28695,
+   "ungefarlig": false
+  },
+  {
+   "id": 48000,
+   "namn": "Salomonruschen och Vårbystafetten",
+   "start": "2027-02-20",
+   "slut": "2027-02-20",
+   "plats": "Vårby skidstadion, Domsjö Örnsköldsvik",
+   "distrikt": "Ångermanland",
+   "arrangor": "Vårby IK",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 63.25581,
+   "lon": 18.71476,
+   "ungefarlig": false
+  },
+  {
+   "id": 47997,
+   "namn": "Haldo Hanssons Minne",
+   "start": "2027-02-20",
+   "slut": "2027-02-20",
+   "plats": "Trångsviken",
+   "distrikt": "Jämtland-Härjedalen",
+   "arrangor": "Alsens IF",
+   "niva": "Nationell",
+   "typ": "Motionsarrangemang",
+   "status": "Anmälan öppen",
+   "lat": 63.3329,
+   "lon": 14.01613,
+   "ungefarlig": false
+  },
+  {
+   "id": 48066,
+   "namn": "Sankt Olofsrännet",
+   "start": "2027-02-20",
+   "slut": "2027-02-21",
+   "plats": "Sundsvall Hulistugan",
+   "distrikt": "Medelpad",
+   "arrangor": "Selånger SOK",
+   "niva": "Nationell",
+   "typ": "Distriktsmästerskap",
+   "status": "Anmälan öppen",
+   "lat": 62.41943,
+   "lon": 17.26061,
    "ungefarlig": false
   },
   {
@@ -2654,6 +2549,21 @@
    "status": "Anmälan öppen",
    "lat": 60.66906,
    "lon": 16.81815,
+   "ungefarlig": false
+  },
+  {
+   "id": 48149,
+   "namn": "Täbycrossen",
+   "start": "2027-02-21",
+   "slut": "2027-02-21",
+   "plats": "Arninge GK",
+   "distrikt": "Stockholm",
+   "arrangor": "Täby IS SK",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 59.48115,
+   "lon": 18.12579,
    "ungefarlig": false
   },
   {
@@ -2732,21 +2642,6 @@
    "ungefarlig": false
   },
   {
-   "id": 48149,
-   "namn": "Täbycrossen",
-   "start": "2027-02-21",
-   "slut": "2027-02-21",
-   "plats": "Arninge GK",
-   "distrikt": "Stockholm",
-   "arrangor": "Täby IS SK",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 59.48115,
-   "lon": 18.12579,
-   "ungefarlig": false
-  },
-  {
    "id": 48290,
    "namn": "Kvällscup #6",
    "start": "2027-02-23",
@@ -2804,6 +2699,21 @@
    "status": "Godkänt",
    "lat": 61.03302,
    "lon": 14.73365,
+   "ungefarlig": false
+  },
+  {
+   "id": 47899,
+   "namn": "NUS längdskidor",
+   "start": "2027-02-27",
+   "slut": "2027-02-28",
+   "plats": "Östersunds skidstadion",
+   "distrikt": "Jämtland-Härjedalen",
+   "arrangor": "Frösö IF",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 63.19121,
+   "lon": 14.66022,
    "ungefarlig": false
   },
   {
@@ -2867,21 +2777,6 @@
    "ungefarlig": false
   },
   {
-   "id": 47899,
-   "namn": "NUS längdskidor",
-   "start": "2027-02-27",
-   "slut": "2027-02-28",
-   "plats": "Östersunds skidstadion",
-   "distrikt": "Jämtland-Härjedalen",
-   "arrangor": "Frösö IF",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 63.19121,
-   "lon": 14.66022,
-   "ungefarlig": false
-  },
-  {
    "id": 47971,
    "namn": "CoreIT Racet",
    "start": "2027-02-28",
@@ -2909,6 +2804,21 @@
    "status": "Godkänt",
    "lat": 64.20668,
    "lon": 19.71721,
+   "ungefarlig": false
+  },
+  {
+   "id": 47739,
+   "namn": "Norsjöloppet",
+   "start": "2027-02-28",
+   "slut": "2027-02-28",
+   "plats": "Norsjö Skidstadion",
+   "distrikt": "Västerbotten",
+   "arrangor": "Föreningen Norsjö Skidor",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 64.91566,
+   "lon": 19.50076,
    "ungefarlig": false
   },
   {
@@ -3032,21 +2942,6 @@
    "ungefarlig": false
   },
   {
-   "id": 48250,
-   "namn": "Upplandscrossen",
-   "start": "2027-03-13",
-   "slut": "2027-03-13",
-   "plats": "Granåsens konstsnöspår Bålsta",
-   "distrikt": "Uppland",
-   "arrangor": "Bålsta SK",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 59.56821,
-   "lon": 17.52936,
-   "ungefarlig": false
-  },
-  {
    "id": 48379,
    "namn": "Saltis Snabbaste",
    "start": "2027-03-13",
@@ -3119,6 +3014,21 @@
    "status": "Godkänt",
    "lat": 65.84026,
    "lon": 21.63461,
+   "ungefarlig": false
+  },
+  {
+   "id": 48250,
+   "namn": "Upplandscrossen",
+   "start": "2027-03-13",
+   "slut": "2027-03-13",
+   "plats": "Granåsens konstsnöspår Bålsta",
+   "distrikt": "Uppland",
+   "arrangor": "Bålsta SK",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 59.56821,
+   "lon": 17.52936,
    "ungefarlig": false
   },
   {
@@ -3257,36 +3167,6 @@
    "ungefarlig": false
   },
   {
-   "id": 47881,
-   "namn": "Tjejmilen Vemdalen Längd",
-   "start": "2027-03-20",
-   "slut": "2027-03-20",
-   "plats": "Vemdalsskalet",
-   "distrikt": "Jämtland-Härjedalen",
-   "arrangor": "Vemdalens IF",
-   "niva": "Nationell",
-   "typ": "Motionsarrangemang",
-   "status": "Godkänt",
-   "lat": 62.48298,
-   "lon": 13.9736,
-   "ungefarlig": false
-  },
-  {
-   "id": 47872,
-   "namn": "Råneälvdalsloppet",
-   "start": "2027-03-20",
-   "slut": "2027-03-20",
-   "plats": "Niemisel",
-   "distrikt": "Norrbotten",
-   "arrangor": "Niemisels AIK",
-   "niva": "Distrikt",
-   "typ": "Motionsarrangemang",
-   "status": "Godkänt",
-   "lat": 66.0192,
-   "lon": 21.98839,
-   "ungefarlig": false
-  },
-  {
    "id": 48002,
    "namn": "Luleå Gjutarens Vinterspel 2027",
    "start": "2027-03-20",
@@ -3329,6 +3209,36 @@
    "status": "Godkänt",
    "lat": 63.89744,
    "lon": 16.36342,
+   "ungefarlig": false
+  },
+  {
+   "id": 47881,
+   "namn": "Tjejmilen Vemdalen Längd",
+   "start": "2027-03-20",
+   "slut": "2027-03-20",
+   "plats": "Vemdalsskalet",
+   "distrikt": "Jämtland-Härjedalen",
+   "arrangor": "Vemdalens IF",
+   "niva": "Nationell",
+   "typ": "Motionsarrangemang",
+   "status": "Godkänt",
+   "lat": 62.48298,
+   "lon": 13.9736,
+   "ungefarlig": false
+  },
+  {
+   "id": 47872,
+   "namn": "Råneälvdalsloppet",
+   "start": "2027-03-20",
+   "slut": "2027-03-20",
+   "plats": "Niemisel",
+   "distrikt": "Norrbotten",
+   "arrangor": "Niemisels AIK",
+   "niva": "Distrikt",
+   "typ": "Motionsarrangemang",
+   "status": "Godkänt",
+   "lat": 66.0192,
+   "lon": 21.98839,
    "ungefarlig": false
   },
   {
