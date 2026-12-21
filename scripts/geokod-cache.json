@@ -284,6 +284,13 @@
       "namn": "Borås kommun, Västra Götalands län, Sverige"
     }
   ],
+  "Bottnaryd": [
+    {
+      "lat": 57.76951,
+      "lon": 13.82613,
+      "namn": "Bottnaryd, Jönköpings kommun, Jönköpings län, 565 76, Sverige"
+    }
+  ],
   "Boxholm": [
     {
       "lat": 58.16667,
@@ -2801,6 +2808,13 @@
       "lat": 59.79353,
       "lon": 13.40685,
       "namn": "Stugan, Munkfors kommun, Värmlands län, 684 93, Sverige"
+    }
+  ],
+  "Älvdalens Skidstadion": [
+    {
+      "lat": 61.22886,
+      "lon": 14.05309,
+      "namn": "Älvdalens skidstadion, Sporthallsvägen, Älvdalen, Älvdalens kommun, Dalarnas län, 796 31, Sverige"
     }
   ],
   "Älvdalens skidstadion": [
