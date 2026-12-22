@@ -1245,6 +1245,7 @@
       "namn": "Källbotten, Persbo, Ludvika kommun, Dalarnas län, 771 36, Sverige"
     }
   ],
+  "Landehof, Landvetter": [],
   "Landsbro": [
     {
       "lat": 57.36962,
@@ -1260,6 +1261,13 @@
       "lat": 56.20505,
       "lon": 15.18425,
       "namn": "Landsbro, Hjälmserydsvägen, Ronneby, Ronneby kommun, Blekinge län, 372 90, Sverige"
+    }
+  ],
+  "Landvetter": [
+    {
+      "lat": 57.68869,
+      "lon": 12.21902,
+      "namn": "Landvetter, Härryda kommun, Västra Götalands län, 438 32, Sverige"
     }
   ],
   "Lassalyckan Ulricehamn": [

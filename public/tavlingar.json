@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-21T09:51:28.132Z",
+ "hamtad": "2026-12-22T09:39:28.152Z",
  "tavlingar": [
   {
    "id": 48276,
@@ -14,36 +14,6 @@
    "status": "Anmälan öppen",
    "lat": 58.16667,
    "lon": 15,
-   "ungefarlig": false
-  },
-  {
-   "id": 47685,
-   "namn": "JulKaramellen",
-   "start": "2026-12-15",
-   "slut": "2026-12-15",
-   "plats": "Borås GIF Arena",
-   "distrikt": "Västergötland",
-   "arrangor": "Borås GIF",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Anmälan stängd",
-   "lat": 57.72108,
-   "lon": 12.94074,
-   "ungefarlig": false
-  },
-  {
-   "id": 48314,
-   "namn": "Tomtesprinten",
-   "start": "2026-12-15",
-   "slut": "2026-12-15",
-   "plats": "Sundbybergs konstsnöspår",
-   "distrikt": "Stockholm",
-   "arrangor": "Sundbybergs IK",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 59.36288,
-   "lon": 17.96814,
    "ungefarlig": false
   },
   {
@@ -164,21 +134,6 @@
    "status": "Anmälan stängd",
    "lat": 60.54805,
    "lon": 14.36799,
-   "ungefarlig": false
-  },
-  {
-   "id": 48265,
-   "namn": "DM-Stafett D/H17-",
-   "start": "2026-12-26",
-   "slut": "2026-12-26",
-   "plats": "Lundåsvallen Häverödal",
-   "distrikt": "Uppland",
-   "arrangor": "Häverödals SK",
-   "niva": "Distrikt",
-   "typ": "Distriktsmästerskap",
-   "status": "Anmälan stängd",
-   "lat": 60.02335,
-   "lon": 18.60107,
    "ungefarlig": false
   },
   {
@@ -422,21 +377,6 @@
    "ungefarlig": false
   },
   {
-   "id": 47924,
-   "namn": "Boden Ski Maraton 2027",
-   "start": "2027-01-09",
-   "slut": "2027-01-09",
-   "plats": "Pagla skidstadion",
-   "distrikt": "Norrbotten",
-   "arrangor": "Sävast Ski Team IF",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 65.84026,
-   "lon": 21.63461,
-   "ungefarlig": false
-  },
-  {
    "id": 47966,
    "namn": "Kovlandsloppet",
    "start": "2027-01-09",
@@ -449,6 +389,21 @@
    "status": "Godkänt",
    "lat": 62.47062,
    "lon": 17.14872,
+   "ungefarlig": false
+  },
+  {
+   "id": 47924,
+   "namn": "Boden Ski Maraton 2027",
+   "start": "2027-01-09",
+   "slut": "2027-01-09",
+   "plats": "Pagla skidstadion",
+   "distrikt": "Norrbotten",
+   "arrangor": "Sävast Ski Team IF",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 65.84026,
+   "lon": 21.63461,
    "ungefarlig": false
   },
   {
@@ -476,7 +431,7 @@
    "arrangor": "Kågedalens SK",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 64.91797,
    "lon": 20.95458,
    "ungefarlig": false
@@ -692,6 +647,21 @@
    "ungefarlig": false
   },
   {
+   "id": 47874,
+   "namn": "Offerdalspropagandan",
+   "start": "2027-01-16",
+   "slut": "2027-01-16",
+   "plats": "Änge, Offerdal",
+   "distrikt": "Jämtland-Härjedalen",
+   "arrangor": "Offerdals SK",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 63.45776,
+   "lon": 14.0639,
+   "ungefarlig": false
+  },
+  {
    "id": 47686,
    "namn": "DM/ Borås Skidfestival",
    "start": "2027-01-16",
@@ -719,21 +689,6 @@
    "status": "Godkänt",
    "lat": 61.00679,
    "lon": 14.50015,
-   "ungefarlig": false
-  },
-  {
-   "id": 47874,
-   "namn": "Offerdalspropagandan",
-   "start": "2027-01-16",
-   "slut": "2027-01-16",
-   "plats": "Änge, Offerdal",
-   "distrikt": "Jämtland-Härjedalen",
-   "arrangor": "Offerdals SK",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 63.45776,
-   "lon": 14.0639,
    "ungefarlig": false
   },
   {
@@ -896,7 +851,7 @@
    "arrangor": "SOK Aneby",
    "niva": "Distrikt",
    "typ": "Distriktsmästerskap",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 56.89348,
    "lon": 13.77849,
    "ungefarlig": false
@@ -1022,6 +977,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48475,
+   "namn": "Kvällscup #3 | Landehofkvällen",
+   "start": "2027-01-21",
+   "slut": "2027-01-21",
+   "plats": "Landehof, Landvetter",
+   "distrikt": "Göteborg",
+   "arrangor": "OK Landehof",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 57.68869,
+   "lon": 12.21902,
+   "ungefarlig": false
+  },
+  {
    "id": 47855,
    "namn": "Hestra Ladys Ski Event",
    "start": "2027-01-22",
@@ -1037,33 +1007,18 @@
    "ungefarlig": false
   },
   {
-   "id": 47792,
-   "namn": "Stora Vildmannaloppet",
+   "id": 47820,
+   "namn": "COOPloppet",
    "start": "2027-01-23",
    "slut": "2027-01-23",
-   "plats": "Nydala",
+   "plats": "Liljaspåren",
    "distrikt": "Västerbotten",
-   "arrangor": "IFK Umeå",
+   "arrangor": "Vännäs SK",
    "niva": "Distrikt",
    "typ": "Tävling",
    "status": "Godkänt",
-   "lat": 63.82773,
-   "lon": 20.34793,
-   "ungefarlig": false
-  },
-  {
-   "id": 47786,
-   "namn": "Hestra Skidultra",
-   "start": "2027-01-23",
-   "slut": "2027-01-23",
-   "plats": "Hestrastugan",
-   "distrikt": "Västergötland",
-   "arrangor": "Hestra IF",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Godkänt",
-   "lat": 57.74938,
-   "lon": 12.8876,
+   "lat": 63.95,
+   "lon": 19.66667,
    "ungefarlig": false
   },
   {
@@ -1097,18 +1052,33 @@
    "ungefarlig": false
   },
   {
-   "id": 47820,
-   "namn": "COOPloppet",
+   "id": 47786,
+   "namn": "Hestra Skidultra",
    "start": "2027-01-23",
    "slut": "2027-01-23",
-   "plats": "Liljaspåren",
-   "distrikt": "Västerbotten",
-   "arrangor": "Vännäs SK",
+   "plats": "Hestrastugan",
+   "distrikt": "Västergötland",
+   "arrangor": "Hestra IF",
    "niva": "Distrikt",
    "typ": "Tävling",
    "status": "Godkänt",
-   "lat": 63.95,
-   "lon": 19.66667,
+   "lat": 57.74938,
+   "lon": 12.8876,
+   "ungefarlig": false
+  },
+  {
+   "id": 47792,
+   "namn": "Stora Vildmannaloppet",
+   "start": "2027-01-23",
+   "slut": "2027-01-23",
+   "plats": "Nydala",
+   "distrikt": "Västerbotten",
+   "arrangor": "IFK Umeå",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 63.82773,
+   "lon": 20.34793,
    "ungefarlig": false
   },
   {
@@ -1397,6 +1367,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48120,
+   "namn": "Tour de Höglandet, deltävling 1",
+   "start": "2027-01-28",
+   "slut": "2027-01-28",
+   "plats": "Eksjö Skidstuga",
+   "distrikt": "Småland",
+   "arrangor": "Eksjö SOK",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 57.66744,
+   "lon": 14.97356,
+   "ungefarlig": false
+  },
+  {
    "id": 48222,
    "namn": "Länsförsäkringar cup, deltävling 3",
    "start": "2027-01-28",
@@ -1457,6 +1442,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48277,
+   "namn": "DM-stafett Uppland D/H35-",
+   "start": "2027-01-29",
+   "slut": "2027-01-29",
+   "plats": "Lundåsvallen Häverödal",
+   "distrikt": "Uppland",
+   "arrangor": "Häverödals SK",
+   "niva": "Distrikt",
+   "typ": "Distriktsmästerskap",
+   "status": "Anmälan öppen",
+   "lat": 60.02335,
+   "lon": 18.60107,
+   "ungefarlig": false
+  },
+  {
    "id": 47896,
    "namn": "Häggenåsskidan",
    "start": "2027-01-30",
@@ -1511,7 +1511,7 @@
    "arrangor": "Timrå SOK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 62.49221,
    "lon": 17.29954,
    "ungefarlig": false
@@ -1661,7 +1661,7 @@
    "arrangor": "SOK Aneby",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 56.89348,
    "lon": 13.77849,
    "ungefarlig": false
@@ -2417,6 +2417,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48471,
+   "namn": "KM - SOK Aneby",
+   "start": "2027-02-14",
+   "slut": "2027-02-14",
+   "plats": "Tallbacken",
+   "distrikt": "Småland",
+   "arrangor": "SOK Aneby",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 56.89348,
+   "lon": 13.77849,
+   "ungefarlig": false
+  },
+  {
    "id": 48453,
    "namn": "Hälsinglands Sparbank Cup deltävling 2",
    "start": "2027-02-16",
@@ -2936,7 +2951,7 @@
    "arrangor": "SOK Aneby",
    "niva": "Klubb",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 56.89348,
    "lon": 13.77849,
    "ungefarlig": false
