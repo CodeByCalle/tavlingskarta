@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-25T09:38:49.653Z",
+ "hamtad": "2026-12-26T09:11:58.287Z",
  "tavlingar": [
   {
    "id": 48276,
@@ -47,36 +47,6 @@
    "ungefarlig": false
   },
   {
-   "id": 48001,
-   "namn": "Vegavallsloppet",
-   "start": "2026-12-19",
-   "slut": "2026-12-19",
-   "plats": "Vegavallen, Tierp",
-   "distrikt": "Uppland",
-   "arrangor": "Tierps IF",
-   "niva": "Distrikt",
-   "typ": "Tävling",
-   "status": "Anmälan stängd",
-   "lat": 60.3528,
-   "lon": 17.50654,
-   "ungefarlig": false
-  },
-  {
-   "id": 48126,
-   "namn": "Järnaspelen",
-   "start": "2026-12-19",
-   "slut": "2026-12-19",
-   "plats": "Snöå skidstadion,Dala-Järna",
-   "distrikt": "Dalarna",
-   "arrangor": "Dala-Järna IK",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Anmälan stängd",
-   "lat": 60.54805,
-   "lon": 14.36799,
-   "ungefarlig": false
-  },
-  {
    "id": 47749,
    "namn": "Mellandags loppet",
    "start": "2026-12-27",
@@ -86,7 +56,7 @@
    "arrangor": "Kiruna Skidor",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 67.85954,
    "lon": 20.23284,
    "ungefarlig": false
@@ -116,7 +86,7 @@
    "arrangor": "Järpens SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 63.34241,
    "lon": 13.47202,
    "ungefarlig": false
@@ -131,7 +101,7 @@
    "arrangor": "Sollefteå Skidor IF",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 63.15548,
    "lon": 17.22783,
    "ungefarlig": false
@@ -1442,6 +1412,36 @@
    "ungefarlig": false
   },
   {
+   "id": 48147,
+   "namn": "DM Klassisk stil",
+   "start": "2027-01-30",
+   "slut": "2027-01-30",
+   "plats": "Arninge GK",
+   "distrikt": "Stockholm",
+   "arrangor": "Täby IS SK",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 59.48115,
+   "lon": 18.12579,
+   "ungefarlig": false
+  },
+  {
+   "id": 48223,
+   "namn": "Graningerundan",
+   "start": "2027-01-30",
+   "slut": "2027-01-30",
+   "plats": "Graninge",
+   "distrikt": "Ångermanland",
+   "arrangor": "Graninge-Alliansen",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 62.99776,
+   "lon": 17.08131,
+   "ungefarlig": false
+  },
+  {
    "id": 48148,
    "namn": "DM Fri stil",
    "start": "2027-01-31",
@@ -2297,6 +2297,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48479,
+   "namn": "Allians Brandsbols SK",
+   "start": "2027-02-14",
+   "slut": "2027-02-14",
+   "plats": "Hedås, Gräsmark",
+   "distrikt": "Värmland",
+   "arrangor": "Brandsbols SK",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 59.51066,
+   "lon": 13.44876,
+   "ungefarlig": false
+  },
+  {
    "id": 48453,
    "namn": "Hälsinglands Sparbank Cup deltävling 2",
    "start": "2027-02-16",
@@ -2612,6 +2627,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48480,
+   "namn": "Allians Lekvattnets SK",
+   "start": "2027-02-21",
+   "slut": "2027-02-21",
+   "plats": "Rabakkoberg",
+   "distrikt": "Värmland",
+   "arrangor": "Brandsbols SK",
+   "niva": "Klubb",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 59.8,
+   "lon": 13.2,
+   "ungefarlig": true
+  },
+  {
    "id": 48462,
    "namn": "Eksjö SOK Höglandszonen detl.4",
    "start": "2027-02-22",
@@ -2864,6 +2894,21 @@
    "status": "Godkänt",
    "lat": 67.1756,
    "lon": 20.661,
+   "ungefarlig": false
+  },
+  {
+   "id": 47787,
+   "namn": "Linnevasan",
+   "start": "2027-03-06",
+   "slut": "2027-03-06",
+   "plats": "Hestrastugan",
+   "distrikt": "Västergötland",
+   "arrangor": "Hestra IF",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 57.74938,
+   "lon": 12.8876,
    "ungefarlig": false
   },
   {

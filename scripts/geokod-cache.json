@@ -308,6 +308,7 @@
       "namn": "Boxholm, Boxholms kommun, Östergötlands län, 590 12, Sverige"
     }
   ],
+  "Brandsbols": [],
   "Brudarebacken": [
     {
       "lat": 57.70077,
@@ -723,6 +724,7 @@
     }
   ],
   "Granåsens konstsnöspår Bålsta": [],
+  "Gräsmark": [],
   "Grönklitt skidstadion": [
     {
       "lat": 61.21092,
@@ -822,6 +824,59 @@
     }
   ],
   "Hamrelia, Duved": [],
+  "Hedås, Gräsmark": [],
+  "Hedås": [
+    {
+      "lat": 59.51066,
+      "lon": 13.44876,
+      "namn": "Hedås, Dyvelsten, Forshaga kommun, Värmlands län, 667 34, Sverige"
+    },
+    {
+      "lat": 59.55683,
+      "lon": 13.77564,
+      "namn": "Hedås, Karlstads kommun, Värmlands län, 660 60, Sverige"
+    },
+    {
+      "lat": 59.99553,
+      "lon": 12.87971,
+      "namn": "Hedås, Sunne kommun, Värmlands län, 686 98, Sverige"
+    },
+    {
+      "lat": 59.50939,
+      "lon": 14.04187,
+      "namn": "Hedås, Storfors kommun, Värmlands län, Sverige"
+    },
+    {
+      "lat": 59.36669,
+      "lon": 14.28187,
+      "namn": "Hedås, Storfors kommun, Värmlands län, 691 93, Sverige"
+    },
+    {
+      "lat": 59.78733,
+      "lon": 13.5055,
+      "namn": "Hedås, Munkfors kommun, Värmlands län, 684 32, Sverige"
+    },
+    {
+      "lat": 60.32858,
+      "lon": 13.38208,
+      "namn": "Hedås, Ennarbolsmon, Norra Ny distrikt, Torsby kommun, Värmlands län, Sverige"
+    },
+    {
+      "lat": 58.78994,
+      "lon": 13.97639,
+      "namn": "Hedås, Mariestads kommun, Västra Götalands län, 542 72, Sverige"
+    },
+    {
+      "lat": 60.1474,
+      "lon": 13.47857,
+      "namn": "Hedås, Södra Mossberg, Hagfors kommun, Värmlands län, 683 61, Sverige"
+    },
+    {
+      "lat": 60.06844,
+      "lon": 13.48331,
+      "namn": "Hedås, Norra Skoga, Hagfors kommun, Värmlands län, Sverige"
+    }
+  ],
   "Hellnerstadion": [
     {
       "lat": 67.10717,
@@ -1686,6 +1741,7 @@
       "namn": "Pumpen, Ekilla gårdsväg, Steninge, Märsta, Sigtuna kommun, Stockholms län, 195 33, Sverige"
     }
   ],
+  "Rabakkoberg": [],
   "Rehns BK": [
     {
       "lat": 59.34254,
