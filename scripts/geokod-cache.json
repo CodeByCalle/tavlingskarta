@@ -1794,6 +1794,23 @@
       "namn": "Rengsjö, Bollnäs kommun, Gävleborgs län, Sverige"
     }
   ],
+  "Rex": [
+    {
+      "lat": 59.27473,
+      "lon": 15.21512,
+      "namn": "Örebro, Örebro kommun, Örebro län, 703 61, Sverige"
+    },
+    {
+      "lat": 59.34135,
+      "lon": 18.05948,
+      "namn": "Rex, Luntmakargatan, Sibirien, Vasastaden, Norra innerstadens stadsdelsområde, Stockholm, Stockholms kommun, Stockholms län, 113 57, Sverige"
+    },
+    {
+      "lat": 55.59365,
+      "lon": 13.02093,
+      "namn": "Rex, 107, Nobelvägen, Östra Sorgenfri, Innerstaden, Malmö, Malmö kommun, Skåne län, 214 33, Sverige"
+    }
+  ],
   "Riksskidstadion Lugnet, Falun": [
     {
       "lat": 60.62027,
