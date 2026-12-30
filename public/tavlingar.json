@@ -1,5 +1,5 @@
 {
- "hamtad": "2026-12-29T10:11:28.790Z",
+ "hamtad": "2026-12-30T10:02:17.450Z",
  "tavlingar": [
   {
    "id": 48276,
@@ -116,7 +116,7 @@
    "arrangor": "Landsbro IF SK",
    "niva": "Klubb",
    "typ": "Tävling",
-   "status": "Anmälan stängd",
+   "status": "Genomfört",
    "lat": 57.36962,
    "lon": 14.90132,
    "ungefarlig": false
@@ -176,7 +176,7 @@
    "arrangor": "IF Hallby SOK",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
+   "status": "Anmälan stängd",
    "lat": 57.78604,
    "lon": 14.08528,
    "ungefarlig": false
@@ -1376,7 +1376,7 @@
    "arrangor": "Täby IS SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 59.48115,
    "lon": 18.12579,
    "ungefarlig": false
@@ -1391,7 +1391,7 @@
    "arrangor": "Graninge-Alliansen",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 62.99776,
    "lon": 17.08131,
    "ungefarlig": false
@@ -1412,18 +1412,18 @@
    "ungefarlig": false
   },
   {
-   "id": 48461,
-   "namn": "Atomic Sprint Race Gimo",
+   "id": 48456,
+   "namn": "104 Åmotforsloppet",
    "start": "2027-01-30",
    "slut": "2027-01-30",
-   "plats": "Gimo Ski Center, Gimo",
-   "distrikt": "Uppland",
-   "arrangor": "Gimo IF SK",
-   "niva": "Regional",
+   "plats": "Sköttvika skidstadion, Åmotfors",
+   "distrikt": "Värmland",
+   "arrangor": "Åmotfors IF",
+   "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 60.17366,
-   "lon": 18.16609,
+   "status": "Godkänt",
+   "lat": 59.76885,
+   "lon": 12.36687,
    "ungefarlig": false
   },
   {
@@ -1436,7 +1436,7 @@
    "arrangor": "Täby IS SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 59.48115,
    "lon": 18.12579,
    "ungefarlig": false
@@ -2546,7 +2546,7 @@
    "arrangor": "Täby IS SK",
    "niva": "Nationell",
    "typ": "Tävling",
-   "status": "Godkänt",
+   "status": "Anmälan öppen",
    "lat": 59.48115,
    "lon": 18.12579,
    "ungefarlig": false
