@@ -1299,6 +1299,58 @@
       "namn": "Kiruna kommun, Norrbottens län, Sverige"
     }
   ],
+  "Kungsgården": [
+    {
+      "lat": 61.36548,
+      "lon": 16.94786,
+      "namn": "Kungsgården, Söderhamns kommun, Gävleborgs län, 826 94, Sverige"
+    },
+    {
+      "lat": 60.60735,
+      "lon": 16.60371,
+      "namn": "Kungsgården, Sandvikens kommun, Gävleborgs län, 812 40, Sverige"
+    },
+    {
+      "lat": 58.29594,
+      "lon": 13.14238,
+      "namn": "Kungsgården, Kvänums distrikt, Vara kommun, Västra Götalands län, 535 91, Sverige"
+    },
+    {
+      "lat": 61.76294,
+      "lon": 17.04287,
+      "namn": "Kungsgården, Knösta, Hudiksvalls kommun, Gävleborgs län, 824 11, Sverige"
+    },
+    {
+      "lat": 63.02515,
+      "lon": 17.81918,
+      "namn": "Kungsgården, Bjärtrå distrikt, Kramfors kommun, Västernorrlands län, Sverige"
+    },
+    {
+      "lat": 63.00451,
+      "lon": 17.8356,
+      "namn": "Kungsgården, Bjärtrå distrikt, Kramfors kommun, Västernorrlands län, 872 96, Sverige"
+    },
+    {
+      "lat": 60.14184,
+      "lon": 16.30697,
+      "namn": "Kungsgården, Avesta kommun, Dalarnas län, 775 95, Sverige"
+    },
+    {
+      "lat": 59.90511,
+      "lon": 17.64188,
+      "namn": "Kungsgården, Husby, Uppsala, Uppsala kommun, Uppsala län, 754 40, Sverige"
+    },
+    {
+      "lat": 55.90561,
+      "lon": 12.69727,
+      "namn": "Kungsgården, Tuna, Landskrona kommun, Skåne län, 260 13, Sverige"
+    },
+    {
+      "lat": 56.79116,
+      "lon": 16.35946,
+      "namn": "Kungsgården, Rockneby, Kalmar kommun, Kalmar län, 395 93, Sverige"
+    }
+  ],
   "Kygelvallen (Edsbyn)": [],
   "Källbotten": [
     {
@@ -1704,6 +1756,18 @@
       "lat": 65.73179,
       "lon": 23.72489,
       "namn": "Ormberget, Seskarö, Haparanda kommun, Norrbottens län, 953 94, Sverige"
+    }
+  ],
+  "Orsa Grönklitt": [
+    {
+      "lat": 61.21673,
+      "lon": 14.54012,
+      "namn": "Grönklitt, Orsa kommun, Dalarnas län, Sverige"
+    },
+    {
+      "lat": 61.20771,
+      "lon": 14.53776,
+      "namn": "Grönklitt, Orsa kommun, Dalarnas län, 794 90, Sverige"
     }
   ],
   "Ottarsborg, Vendel": [],
