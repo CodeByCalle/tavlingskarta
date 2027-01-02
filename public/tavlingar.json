@@ -1,5 +1,5 @@
 {
- "hamtad": "2027-01-01T10:25:30.921Z",
+ "hamtad": "2027-01-02T09:42:55.642Z",
  "tavlingar": [
   {
    "id": 48276,
@@ -101,7 +101,7 @@
    "arrangor": "IFK Skövde SK",
    "niva": "Distrikt",
    "typ": "Tävling",
-   "status": "Anmälan stängd",
+   "status": "Genomfört",
    "lat": 58.44335,
    "lon": 13.77569,
    "ungefarlig": false
@@ -554,6 +554,21 @@
    "status": "Anmälan öppen",
    "lat": 65.73179,
    "lon": 23.72489,
+   "ungefarlig": false
+  },
+  {
+   "id": 48004,
+   "namn": "Anundsjöloppet",
+   "start": "2027-01-16",
+   "slut": "2027-01-16",
+   "plats": "Olympia. Bredbyn",
+   "distrikt": "Ångermanland",
+   "arrangor": "Anundsjö IF",
+   "niva": "Distrikt",
+   "typ": "Tävling",
+   "status": "Anmälan öppen",
+   "lat": 63.44473,
+   "lon": 18.10509,
    "ungefarlig": false
   },
   {
@@ -1022,6 +1037,21 @@
    "ungefarlig": false
   },
   {
+   "id": 48497,
+   "namn": "Ungdomskannan 2027",
+   "start": "2027-01-23",
+   "slut": "2027-01-23",
+   "plats": "Kungsgården",
+   "distrikt": "Gästrikland",
+   "arrangor": "Kungsgårdens SK",
+   "niva": "Nationell",
+   "typ": "Tävling",
+   "status": "Godkänt",
+   "lat": 61.36548,
+   "lon": 16.94786,
+   "ungefarlig": false
+  },
+  {
    "id": 47932,
    "namn": "OnePartnerGroup Ski Marathon Östersund",
    "start": "2027-01-24",
@@ -1214,6 +1244,21 @@
    "status": "Anmälan öppen",
    "lat": 60.60162,
    "lon": 15.63676,
+   "ungefarlig": false
+  },
+  {
+   "id": 48488,
+   "namn": "DM Sprint",
+   "start": "2027-01-27",
+   "slut": "2027-01-27",
+   "plats": "Ätrans skidcenter",
+   "distrikt": "Halland",
+   "arrangor": "Ätrans IF",
+   "niva": "Distrikt",
+   "typ": "Distriktsmästerskap",
+   "status": "Godkänt",
+   "lat": 57.12207,
+   "lon": 12.94866,
    "ungefarlig": false
   },
   {
@@ -1412,36 +1457,6 @@
    "ungefarlig": false
   },
   {
-   "id": 48456,
-   "namn": "104 Åmotforsloppet",
-   "start": "2027-01-30",
-   "slut": "2027-01-30",
-   "plats": "Sköttvika skidstadion, Åmotfors",
-   "distrikt": "Värmland",
-   "arrangor": "Åmotfors IF",
-   "niva": "Nationell",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 59.76885,
-   "lon": 12.36687,
-   "ungefarlig": false
-  },
-  {
-   "id": 48461,
-   "namn": "Atomic Sprint Race Gimo",
-   "start": "2027-01-30",
-   "slut": "2027-01-30",
-   "plats": "Gimo Ski Center, Gimo",
-   "distrikt": "Uppland",
-   "arrangor": "Gimo IF SK",
-   "niva": "Regional",
-   "typ": "Tävling",
-   "status": "Anmälan öppen",
-   "lat": 60.17366,
-   "lon": 18.16609,
-   "ungefarlig": false
-  },
-  {
    "id": 48148,
    "namn": "DM Fri stil",
    "start": "2027-01-31",
@@ -1590,6 +1605,21 @@
    "lat": 65.76166,
    "lon": 21.75102,
    "ungefarlig": false
+  },
+  {
+   "id": 48493,
+   "namn": "DM Sprint 20km klassisk",
+   "start": "2027-02-03",
+   "slut": "2027-02-03",
+   "plats": null,
+   "distrikt": "Halland",
+   "arrangor": "OK Löftan",
+   "niva": "Distrikt",
+   "typ": "Distriktsmästerskap",
+   "status": "Godkänt",
+   "lat": 56.9,
+   "lon": 12.7,
+   "ungefarlig": true
   },
   {
    "id": 47764,
@@ -2864,21 +2894,6 @@
    "status": "Godkänt",
    "lat": 63.3291,
    "lon": 19.164,
-   "ungefarlig": false
-  },
-  {
-   "id": 47754,
-   "namn": "7-mila",
-   "start": "2027-02-28",
-   "slut": "2027-02-28",
-   "plats": "Vindeln-Robertsfors",
-   "distrikt": "Västerbotten",
-   "arrangor": "7-Mila Skidklubb",
-   "niva": "Nordisk",
-   "typ": "Nordisk tävling",
-   "status": "Godkänt",
-   "lat": 64.20668,
-   "lon": 19.71721,
    "ungefarlig": false
   },
   {

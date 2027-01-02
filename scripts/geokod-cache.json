@@ -1473,6 +1473,7 @@
       "namn": "Lundasvallen, Kilvägen, Häverödal, Norrtälje kommun, Stockholms län, 763 43, Sverige"
     }
   ],
+  "Löftan": [],
   "Malmbergets AIF": [],
   "Malung": [
     {
@@ -2918,6 +2919,18 @@
   "bestämt": [],
   "friluftscenter": [],
   "konstsnöspår": [],
+  "skidcenter": [
+    {
+      "lat": 65.16147,
+      "lon": 20.13407,
+      "namn": "Storklinta Skidcenter, AC 902, Brännäs, Skellefteå kommun, Västerbottens län, Sverige"
+    },
+    {
+      "lat": 63.3884,
+      "lon": 13.1525,
+      "namn": "Skidcenter Åre Björnen, Fröåvägen, Björnänge, Åre Björnen, Åre kommun, Jämtlands län, 837 91, Sverige"
+    }
+  ],
   "stugan": [
     {
       "lat": 59.87364,
@@ -2997,6 +3010,24 @@
       "lat": 63.45776,
       "lon": 14.0639,
       "namn": "ICA Änge, 20, Centralvägen, Högkläppen, Änge, Krokoms kommun, Jämtlands län, Sverige"
+    }
+  ],
+  "Ätrans skidcenter": [],
+  "Ätrans": [
+    {
+      "lat": 57.12207,
+      "lon": 12.94866,
+      "namn": "Ätrans Lanthandel, Torgvägen, Ätran, Falkenbergs kommun, Hallands län, Sverige"
+    },
+    {
+      "lat": 57.12045,
+      "lon": 12.94295,
+      "namn": "Ätrans Restaurang, Björkväg, Ätran, Falkenbergs kommun, Hallands län, Sverige"
+    },
+    {
+      "lat": 57.12463,
+      "lon": 12.9501,
+      "namn": "Ätrans Fritidsanläggning, Eseredsvägen, Ätran, Falkenbergs kommun, Hallands län, Sverige"
     }
   ],
   "Åbyvallen, Valbo": [
